@@ -1,0 +1,27 @@
+---
+# Sonoff S31 (15A). Portable power monitor: no fixed area, moved to
+# whatever load needs measuring. Formerly deep-freeze (retired).
+substitutions:
+  name: deployable-15a-power-monitor
+  friendly_name: Deployable 15A Power Monitor
+  ip_address: 10.3.2.48
+  # Raw watts above which the load counts as on. Retune per load:
+  # first use (a TV): off/standby 0.02 W, on 47 W.
+  load_on_threshold_w: "5"
+
+packages:
+  power-monitor: !include devices/sonoff-s31-power-monitor.yaml
+
+# Fast on/off state from the unfiltered reading (~1 s), since the package's
+# power sensors are 60 s averages.
+binary_sensor:
+  - platform: template
+    name: "Load On"
+    device_class: power
+    lambda: |-
+      float w = id(my_power).raw_state;
+      if (isnan(w)) return {};
+      return w > ${load_on_threshold_w};
+    filters:
+      - delayed_on: 2s
+      - delayed_off: 5s

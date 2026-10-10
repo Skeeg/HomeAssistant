@@ -1,4 +1,6 @@
 ---
+# IR bench: captures codes from any remote (logs) and test-fires codes from HA
+# actions, so public code databases can be tried without a reflash.
 substitutions:
   esp32_variant: esp32
   button_as_internal: "true"
@@ -14,7 +16,6 @@ substitutions:
 packages:
   api: !include common/api.yaml
   common-elements: !include common/common-elements.yaml
-  # common-esp8266: !include common/common-esp8266.yaml
   common-esp32: !include common/common-esp32.yaml
   esphome: !include common/esphome.yaml
   logger: !include common/logger.yaml
@@ -22,22 +23,11 @@ packages:
   time: !include common/time.yaml
   web: !include common/web-server.yaml
   wifi: !include common/wifi.yaml
-  # maintv: !include common/infrared/ir-main-tv.yaml
-  # soundbar: !include common/infrared/ir-sony-soundbar.yaml
-
-
-# esphome:
-#   name: esp32-bluetooth-proxy
-#   friendly_name: Bluetooth Proxy
-#   min_version: 2025.8.0
-#   # platform: esp32
-#   # name_add_mac_suffix: true
 
 esp32:
   variant: esp32
   framework:
     type: esp-idf
-
 
 esphome:
   area: 'Family'
@@ -46,19 +36,64 @@ remote_receiver:
   pin:
     number: GPIO26
     inverted: true
-  dump: all
+  # jvc, lg and pioneer only re-decode NEC frames; dropping them halves the
+  # log volume ("remote_receiver took a long time" with dump: all).
+  dump:
+    - nec
+    - samsung
+    - samsung36
+    - sony
+    - rc5
+    - rc6
+    - panasonic
+    - aeha
+    - coolix
+    - midea
+    - toshiba_ac
+    # catch-all: protocols without a native dumper show up here
+    - pronto
 
 remote_transmitter:
   pin: GPIO25
   carrier_duty_percent: 50%
   id: ir_transmitter
 
-# logger:
-#   level: INFO
-
-# on_boot:
-#   then:
-#     - logger.set_level: INFO
-#     - logger.set_level:
-#         level: DEBUG
-#         tag: mqtt.client
+api:
+  actions:
+    # 16-bit address/command exactly as the receiver logs them (e.g. 0xFB04 / 0xFD02)
+    - action: send_nec
+      variables:
+        address: int
+        command: int
+        repeats: int
+      then:
+        - remote_transmitter.transmit_nec:
+            address: !lambda 'return (uint16_t) address;'
+            command: !lambda 'return (uint16_t) command;'
+            command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
+    # 8-bit address/command as code databases list them (e.g. 0x04 / 0x02);
+    # the inverted check byte is added here
+    - action: send_nec_8bit
+      variables:
+        address: int
+        command: int
+        repeats: int
+      then:
+        - remote_transmitter.transmit_nec:
+            address: !lambda 'return (uint16_t) ((((~address) & 0xFF) << 8) | (address & 0xFF));'
+            command: !lambda 'return (uint16_t) ((((~command) & 0xFF) << 8) | (command & 0xFF));'
+            command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
+    - action: send_pronto
+      variables:
+        data: string
+      then:
+        - remote_transmitter.transmit_pronto:
+            data: !lambda 'return data;'
+    - action: send_raw
+      variables:
+        code: int[]
+        carrier_hz: int
+      then:
+        - remote_transmitter.transmit_raw:
+            code: !lambda 'return std::vector<int32_t>(code.begin(), code.end());'
+            carrier_frequency: !lambda 'return (uint32_t) carrier_hz;'
