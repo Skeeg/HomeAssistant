@@ -1,0 +1,16 @@
+---
+# Sonoff BASIC R4 (ex-spare unused-173).
+substitutions:
+  name: austins-lamp
+  friendly_name: Austins Lamp
+  ip_address: 10.3.2.173
+  daily_timer_on_hour: "6"
+  daily_timer_off_hour: "5"
+  mdi_icon: 'mdi:lamp'
+
+packages:
+  switch: !include devices/sonoff-basic-r4.yaml
+  daily-timer: !include common/timers/daily-timer.yaml
+
+esphome:
+  area: 'Austins'
