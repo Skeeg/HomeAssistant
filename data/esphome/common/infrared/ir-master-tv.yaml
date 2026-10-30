@@ -1,0 +1,37 @@
+button:
+  # discrete codes, verified: repeated On stays on, repeated Off stays off
+  - platform: template
+    name: "Master TV: Power On"
+    icon: 'mdi:power'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E09966
+          nbits: 32
+  - platform: template
+    name: "Master TV: Power Off"
+    icon: 'mdi:power-off'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E019E6
+          nbits: 32
+  - platform: template
+    name: "Master TV: Apple TV"
+    icon: "mdi:apple"
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E09768
+          nbits: 32
+  - platform: template
+    name: "Master TV: Steam Deck"
+    icon: "mdi:steam"
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E07D82
+          nbits: 32
+  - platform: template
+    name: "Master TV: MiSTer"
+    icon: "mdi:nintendo-game-boy"
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E043BC
+          nbits: 32
