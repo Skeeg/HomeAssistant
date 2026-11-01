@@ -1,0 +1,42 @@
+---
+# Raw IR send actions, so codes can be tried from HA without a reflash.
+# HA exposes them as esphome.<device>_send_<protocol>. Needs one remote_transmitter.
+api:
+  actions:
+    # 16-bit address/command exactly as the receiver logs them (e.g. 0xFB04 / 0xFD02)
+    - action: send_nec
+      variables:
+        address: int
+        command: int
+        repeats: int
+      then:
+        - remote_transmitter.transmit_nec:
+            address: !lambda 'return (uint16_t) address;'
+            command: !lambda 'return (uint16_t) command;'
+            command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
+    # 8-bit address/command as code databases list them (e.g. 0x04 / 0x02);
+    # the inverted check byte is added here
+    - action: send_nec_8bit
+      variables:
+        address: int
+        command: int
+        repeats: int
+      then:
+        - remote_transmitter.transmit_nec:
+            address: !lambda 'return (uint16_t) ((((~address) & 0xFF) << 8) | (address & 0xFF));'
+            command: !lambda 'return (uint16_t) ((((~command) & 0xFF) << 8) | (command & 0xFF));'
+            command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
+    - action: send_pronto
+      variables:
+        data: string
+      then:
+        - remote_transmitter.transmit_pronto:
+            data: !lambda 'return data;'
+    - action: send_raw
+      variables:
+        code: int[]
+        carrier_hz: int
+      then:
+        - remote_transmitter.transmit_raw:
+            code: !lambda 'return std::vector<int32_t>(code.begin(), code.end());'
+            carrier_frequency: !lambda 'return (uint32_t) carrier_hz;'

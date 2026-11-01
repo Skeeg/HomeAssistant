@@ -17,6 +17,7 @@ packages:
   wifi: !include common/wifi.yaml
   maintv: !include common/infrared/ir-main-tv.yaml
   soundbar: !include common/infrared/ir-sony-soundbar.yaml
+  ir-send: !include common/infrared/ir-send-actions.yaml
 
 esphome:
   area: 'Family'
