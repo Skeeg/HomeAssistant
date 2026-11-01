@@ -23,8 +23,6 @@ packages:
   time: !include common/time.yaml
   web: !include common/web-server.yaml
   wifi: !include common/wifi.yaml
-  # interim: the bench sits in front of the master TV until it has its own blaster
-  ir-master-tv: !include common/infrared/ir-master-tv.yaml
 
 esp32:
   variant: esp32
