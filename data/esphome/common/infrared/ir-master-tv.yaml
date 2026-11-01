@@ -1,37 +1,425 @@
 button:
-  # discrete codes, verified: repeated On stays on, repeated Off stays off
+  # Power (discrete verified 2026-10-29)
   - platform: template
     name: "Master TV: Power On"
     icon: 'mdi:power'
     on_press:
       - remote_transmitter.transmit_samsung:
-          data: 0xE0E09966
+          data: 0xE0E09966  # cmd 0x99
           nbits: 32
   - platform: template
     name: "Master TV: Power Off"
     icon: 'mdi:power-off'
     on_press:
       - remote_transmitter.transmit_samsung:
-          data: 0xE0E019E6
+          data: 0xE0E019E6  # cmd 0x98
           nbits: 32
+  # Inputs (discrete verified 2026-10-29)
   - platform: template
     name: "Master TV: Apple TV"
-    icon: "mdi:apple"
+    icon: 'mdi:apple'
     on_press:
       - remote_transmitter.transmit_samsung:
-          data: 0xE0E09768
+          data: 0xE0E09768  # cmd 0xE9
           nbits: 32
   - platform: template
     name: "Master TV: Steam Deck"
-    icon: "mdi:steam"
+    icon: 'mdi:steam'
     on_press:
       - remote_transmitter.transmit_samsung:
-          data: 0xE0E07D82
+          data: 0xE0E07D82  # cmd 0xBE
           nbits: 32
   - platform: template
     name: "Master TV: MiSTer"
-    icon: "mdi:nintendo-game-boy"
+    icon: 'mdi:nintendo-game-boy'
     on_press:
       - remote_transmitter.transmit_samsung:
-          data: 0xE0E043BC
+          data: 0xE0E043BC  # cmd 0xC2
+          nbits: 32
+  # Same three codes under their port names, for browsing the entity list
+  - platform: template
+    name: "Master TV: Input HDMI 1"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E09768  # cmd 0xE9
+          nbits: 32
+  - platform: template
+    name: "Master TV: Input HDMI 2"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E07D82  # cmd 0xBE
+          nbits: 32
+  - platform: template
+    name: "Master TV: Input HDMI 3"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E043BC  # cmd 0xC2
+          nbits: 32
+  # --- UNVERIFIED below this line: Flipper-IRDB consensus, test plan T1-T7 ---
+  # T1 power toggle, source, discrete inputs
+  - platform: template
+    name: "Master TV: Power Toggle"
+    icon: 'mdi:power-cycle'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E040BF  # cmd 0x02
+          nbits: 32
+  - platform: template
+    name: "Master TV: Source"
+    icon: 'mdi:import'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0807F  # cmd 0x01
+          nbits: 32
+  - platform: template
+    name: "Master TV: Input TV"
+    icon: 'mdi:television-classic'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0D827  # cmd 0x1B
+          nbits: 32
+  - platform: template
+    name: "Master TV: Input AV"
+    icon: 'mdi:video-input-component'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E021DE  # cmd 0x84
+          nbits: 32
+  - platform: template
+    name: "Master TV: Input Component"
+    icon: 'mdi:video-input-component'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0619E  # cmd 0x86
+          nbits: 32
+  # T2 volume
+  - platform: template
+    name: "Master TV: Volume Up"
+    icon: 'mdi:volume-plus'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0E01F  # cmd 0x07
+          nbits: 32
+  - platform: template
+    name: "Master TV: Volume Down"
+    icon: 'mdi:volume-minus'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0D02F  # cmd 0x0B
+          nbits: 32
+  - platform: template
+    name: "Master TV: Mute"
+    icon: 'mdi:volume-mute'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0F00F  # cmd 0x0F
+          nbits: 32
+  # T3 navigation
+  - platform: template
+    name: "Master TV: Menu"
+    icon: 'mdi:menu'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E058A7  # cmd 0x1A
+          nbits: 32
+  - platform: template
+    name: "Master TV: Home"
+    icon: 'mdi:home'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E09E61  # cmd 0x79
+          nbits: 32
+  - platform: template
+    name: "Master TV: Up"
+    icon: 'mdi:arrow-up-bold'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E006F9  # cmd 0x60
+          nbits: 32
+  - platform: template
+    name: "Master TV: Down"
+    icon: 'mdi:arrow-down-bold'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E08679  # cmd 0x61
+          nbits: 32
+  - platform: template
+    name: "Master TV: Left"
+    icon: 'mdi:arrow-left-bold'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A659  # cmd 0x65
+          nbits: 32
+  - platform: template
+    name: "Master TV: Right"
+    icon: 'mdi:arrow-right-bold'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E046B9  # cmd 0x62
+          nbits: 32
+  - platform: template
+    name: "Master TV: Enter"
+    icon: 'mdi:gesture-tap-button'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E016E9  # cmd 0x68
+          nbits: 32
+  - platform: template
+    name: "Master TV: Return"
+    icon: 'mdi:keyboard-return'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E01AE5  # cmd 0x58
+          nbits: 32
+  - platform: template
+    name: "Master TV: Exit"
+    icon: 'mdi:keyboard-esc'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0B44B  # cmd 0x2D
+          nbits: 32
+  - platform: template
+    name: "Master TV: Tools"
+    icon: 'mdi:tools'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0D22D  # cmd 0x4B
+          nbits: 32
+  - platform: template
+    name: "Master TV: Info"
+    icon: 'mdi:information-outline'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0F807  # cmd 0x1F
+          nbits: 32
+  - platform: template
+    name: "Master TV: Guide"
+    icon: 'mdi:television-guide'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0F20D  # cmd 0x4F
+          nbits: 32
+  # T4 channels and digits (tuner)
+  - platform: template
+    name: "Master TV: Channel Up"
+    icon: 'mdi:chevron-up'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E048B7  # cmd 0x12
+          nbits: 32
+  - platform: template
+    name: "Master TV: Channel Down"
+    icon: 'mdi:chevron-down'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E008F7  # cmd 0x10
+          nbits: 32
+  - platform: template
+    name: "Master TV: Previous Channel"
+    icon: 'mdi:history'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0C837  # cmd 0x13
+          nbits: 32
+  - platform: template
+    name: "Master TV: Channel List"
+    icon: 'mdi:format-list-bulleted'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0D629  # cmd 0x6B
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 0"
+    icon: 'mdi:numeric-0'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E08877  # cmd 0x11
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 1"
+    icon: 'mdi:numeric-1'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E020DF  # cmd 0x04
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 2"
+    icon: 'mdi:numeric-2'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A05F  # cmd 0x05
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 3"
+    icon: 'mdi:numeric-3'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0609F  # cmd 0x06
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 4"
+    icon: 'mdi:numeric-4'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E010EF  # cmd 0x08
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 5"
+    icon: 'mdi:numeric-5'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0906F  # cmd 0x09
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 6"
+    icon: 'mdi:numeric-6'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E050AF  # cmd 0x0A
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 7"
+    icon: 'mdi:numeric-7'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E030CF  # cmd 0x0C
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 8"
+    icon: 'mdi:numeric-8'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0B04F  # cmd 0x0D
+          nbits: 32
+  - platform: template
+    name: "Master TV: Digit 9"
+    icon: 'mdi:numeric-9'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0708F  # cmd 0x0E
+          nbits: 32
+  - platform: template
+    name: "Master TV: Dash"
+    icon: 'mdi:minus'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0C43B  # cmd 0x23
+          nbits: 32
+  # T5 colour keys
+  - platform: template
+    name: "Master TV: Red"
+    icon: 'mdi:alpha-a-box'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E036C9  # cmd 0x6C
+          nbits: 32
+  - platform: template
+    name: "Master TV: Green"
+    icon: 'mdi:alpha-b-box'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E028D7  # cmd 0x14
+          nbits: 32
+  - platform: template
+    name: "Master TV: Yellow"
+    icon: 'mdi:alpha-c-box'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A857  # cmd 0x15
+          nbits: 32
+  - platform: template
+    name: "Master TV: Blue"
+    icon: 'mdi:alpha-d-box'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E06897  # cmd 0x16
+          nbits: 32
+  # T6 transport (works only with HDMI-CEC devices or USB media)
+  - platform: template
+    name: "Master TV: Play"
+    icon: 'mdi:play'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0E21D  # cmd 0x47
+          nbits: 32
+  - platform: template
+    name: "Master TV: Pause"
+    icon: 'mdi:pause'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E052AD  # cmd 0x4A
+          nbits: 32
+  - platform: template
+    name: "Master TV: Stop"
+    icon: 'mdi:stop'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0629D  # cmd 0x46
+          nbits: 32
+  - platform: template
+    name: "Master TV: Rewind"
+    icon: 'mdi:rewind'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A25D  # cmd 0x45
+          nbits: 32
+  - platform: template
+    name: "Master TV: Fast Forward"
+    icon: 'mdi:fast-forward'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E012ED  # cmd 0x48
+          nbits: 32
+  - platform: template
+    name: "Master TV: Record"
+    icon: 'mdi:record'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0926D  # cmd 0x49
+          nbits: 32
+  # T7 settings keys (change state; test last, undo each)
+  - platform: template
+    name: "Master TV: Picture Size"
+    icon: 'mdi:aspect-ratio'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E07C83  # cmd 0x3E
+          nbits: 32
+  - platform: template
+    name: "Master TV: Picture Mode"
+    icon: 'mdi:image-edit'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E014EB  # cmd 0x28
+          nbits: 32
+  - platform: template
+    name: "Master TV: Sound Mode"
+    icon: 'mdi:surround-sound'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0D42B  # cmd 0x2B
+          nbits: 32
+  - platform: template
+    name: "Master TV: Captions"
+    icon: 'mdi:closed-caption'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A45B  # cmd 0x25
+          nbits: 32
+  - platform: template
+    name: "Master TV: Sleep Timer"
+    icon: 'mdi:sleep'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0C03F  # cmd 0x03
+          nbits: 32
+  - platform: template
+    name: "Master TV: E-Manual"
+    icon: 'mdi:book-open-variant'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0FC03  # cmd 0x3F
           nbits: 32
