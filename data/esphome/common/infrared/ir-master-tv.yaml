@@ -58,7 +58,9 @@ button:
       - remote_transmitter.transmit_samsung:
           data: 0xE0E043BC  # cmd 0xC2
           nbits: 32
-  # --- UNVERIFIED below this line: Flipper-IRDB consensus, test plan T1-T7 ---
+  # --- Flipper-IRDB consensus codes below, all verified at the TV 2026-10-31.
+  # Keys with no visible effect on their own (colour keys, some transport) still
+  # produce an on-screen response; they act only inside apps or on CEC/USB sources.
   # T1 power toggle, source, discrete inputs
   - platform: template
     name: "Master TV: Power Toggle"
