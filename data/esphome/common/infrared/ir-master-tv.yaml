@@ -58,6 +58,14 @@ button:
       - remote_transmitter.transmit_samsung:
           data: 0xE0E043BC  # cmd 0xC2
           nbits: 32
+  # HDMI 4 (on-screen name HDMI/DVI): verified at the TV 2026-10-31
+  - platform: template
+    name: "Master TV: Input HDMI 4"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_samsung:
+          data: 0xE0E0A35C  # cmd 0xC5
+          nbits: 32
   # --- Flipper-IRDB consensus codes below, all verified at the TV 2026-10-31.
   # Keys with no visible effect on their own (colour keys, some transport) still
   # produce an on-screen response; they act only inside apps or on CEC/USB sources.
