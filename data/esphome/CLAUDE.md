@@ -107,3 +107,9 @@ All credentials are in `secrets.yaml` and referenced with `!secret`. Never hardc
 ## Inactive Devices
 
 Devices no longer in use go in `spares/uninstalled/`. Devices pending repair go in `spares/possible_repairs/`. Do not delete configs for physical hardware that may be reused.
+
+## IPs stay with the hardware
+
+Once a device has been assigned an IP (including as an `unused-NNN` spare), that IP never moves. To deploy a spare in place of another device, rename the spare's config and keep its IP. Never re-IP it to the old device's address. Downstream things key on the entity id, not the IP, so matching the old `name`/`friendly_name` is enough.
+
+When hardware dies, `git rm` its config. Its IP then counts as free, since the conflict check in "Adding a New Device" looks at live configs only. Example: 2026-11-06, the W-US002S `mister-pi` at `10.3.2.57` died. Spare `unused-176` became `mister-pi` at `10.3.2.176`, and `.57` was freed.

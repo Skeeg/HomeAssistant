@@ -1,15 +1,14 @@
 ---
+# Sonoff BASIC R4, deployed 2026-11-06 from spare unused-176.
+# The IP stays with the hardware: it was assigned as unused-176 and never moves.
+# (The previous mister-pi, a W-US002S at 10.3.2.57, died; that IP is free.)
 substitutions:
   name: mister-pi
   friendly_name: MiSTER Pi
-  ip_address: 10.3.2.57
-  voltage_divider: "2069.986759838176" #Calibrated on 2025-03-16
-  current_resistor: "0.002372161940866017" #New values via calculator at https://esphome.io/components/sensor/hlw8012.html
-  current_multiply: "1.007049880556328"
-  device_restore_mode: "ALWAYS_OFF"
+  ip_address: 10.3.2.176
 
 packages:
-  power-monitor: !include devices/w-us002s-power-monitor.yaml
+  switch: !include devices/sonoff-basic-r4.yaml
 
 esphome:
   area: 'Office'
