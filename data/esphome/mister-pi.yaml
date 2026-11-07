@@ -6,6 +6,7 @@ substitutions:
   name: mister-pi
   friendly_name: MiSTER Pi
   ip_address: 10.3.2.176
+  bluetooth_proxy: "true"
 
 packages:
   switch: !include devices/sonoff-basic-r4.yaml
