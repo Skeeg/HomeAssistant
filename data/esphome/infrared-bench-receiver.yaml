@@ -1,0 +1,54 @@
+---
+# IR bench receiver: Lolin S2 mini (ESP32-S2) on the IR carrier board,
+# demodulating IR receiver module on GPIO16. Captures codes from any remote
+# into the device log. Pairs with infrared-bench-transmitter.
+# Power the receiver module from 3V3, not VBUS: its output idles at VCC and
+# the S2 GPIOs are not 5 V tolerant.
+substitutions:
+  esp32_variant: esp32s2
+  button_as_internal: "true"
+  device_restore_mode: "ALWAYS_ON"
+  name: infrared-bench-receiver
+  friendly_name: Infrared Bench Receiver
+  ip_address: 10.3.2.180
+  mdi_icon: 'mdi:remote'
+  # Pin ESP32 platform WiFi defaults (common/wifi.yaml defaults to ESP8266 values)
+  wifi_output_power: "20.5"
+  wifi_power_save_mode: "LIGHT"
+
+packages:
+  api: !include common/api.yaml
+  common-elements: !include common/common-elements.yaml
+  common-esp32: !include common/common-esp32.yaml
+  esphome: !include common/esphome.yaml
+  logger: !include common/logger.yaml
+  ota: !include common/ota.yaml
+  time: !include common/time.yaml
+  web: !include common/web-server.yaml
+  wifi: !include common/wifi.yaml
+
+esp32:
+  variant: ${esp32_variant}
+  framework:
+    type: esp-idf
+
+remote_receiver:
+  pin:
+    number: GPIO16
+    inverted: true
+  # Same dumper set as infrared-controller-scanner: jvc, lg and pioneer only
+  # re-decode NEC frames, so they are left out to halve the log volume.
+  dump:
+    - nec
+    - samsung
+    - samsung36
+    - sony
+    - rc5
+    - rc6
+    - panasonic
+    - aeha
+    - coolix
+    - midea
+    - toshiba_ac
+    # catch-all: protocols without a native dumper show up here
+    - pronto

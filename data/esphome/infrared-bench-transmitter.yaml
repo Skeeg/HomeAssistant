@@ -1,0 +1,38 @@
+---
+# IR bench transmitter: Lolin S2 mini (ESP32-S2) on the IR carrier board,
+# two-LED IR module on GPIO16 (module VCC on VBUS 5 V). Test-fires codes
+# from HA actions (esphome.infrared_bench_transmitter_send_*), so codes can
+# be tried without a reflash. Pairs with infrared-bench-receiver.
+substitutions:
+  esp32_variant: esp32s2
+  button_as_internal: "true"
+  device_restore_mode: "ALWAYS_ON"
+  name: infrared-bench-transmitter
+  friendly_name: Infrared Bench Transmitter
+  ip_address: 10.3.2.179
+  mdi_icon: 'mdi:remote'
+  # Pin ESP32 platform WiFi defaults (common/wifi.yaml defaults to ESP8266 values)
+  wifi_output_power: "20.5"
+  wifi_power_save_mode: "LIGHT"
+
+packages:
+  api: !include common/api.yaml
+  common-elements: !include common/common-elements.yaml
+  common-esp32: !include common/common-esp32.yaml
+  esphome: !include common/esphome.yaml
+  logger: !include common/logger.yaml
+  ota: !include common/ota.yaml
+  time: !include common/time.yaml
+  web: !include common/web-server.yaml
+  wifi: !include common/wifi.yaml
+  ir-send: !include common/infrared/ir-send-actions.yaml
+
+esp32:
+  variant: ${esp32_variant}
+  framework:
+    type: esp-idf
+
+remote_transmitter:
+  pin: GPIO16
+  carrier_duty_percent: 50%
+  id: ir_transmitter
