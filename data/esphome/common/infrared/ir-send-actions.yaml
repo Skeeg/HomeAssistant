@@ -26,6 +26,24 @@ api:
             address: !lambda 'return (uint16_t) ((((~address) & 0xFF) << 8) | (address & 0xFF));'
             command: !lambda 'return (uint16_t) ((((~command) & 0xFF) << 8) | (command & 0xFF));'
             command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
+    # Samsung32, 8-bit address/command as code databases list them (e.g. master
+    # TV 0x07 / 0x99 -> data 0xE0E09966). The 32-bit word does not fit an int arg.
+    - action: send_samsung
+      variables:
+        address: int
+        command: int
+      then:
+        - remote_transmitter.transmit_samsung:
+            data: !lambda |-
+              auto rev = [](uint8_t b) -> uint32_t {
+                b = (b & 0xF0) >> 4 | (b & 0x0F) << 4;
+                b = (b & 0xCC) >> 2 | (b & 0x33) << 2;
+                b = (b & 0xAA) >> 1 | (b & 0x55) << 1;
+                return b;
+              };
+              uint32_t a = rev(address & 0xFF), c = rev(command & 0xFF);
+              return (a << 24) | (a << 16) | (c << 8) | ((~c) & 0xFF);
+            nbits: 32
     - action: send_pronto
       variables:
         data: string
