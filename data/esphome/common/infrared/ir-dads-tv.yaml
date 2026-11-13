@@ -1,0 +1,206 @@
+---
+# Dads TV: LG 43UP7560AUD, NEC address 0x04 (frame 0xFB04), 8-bit commands.
+# Discrete power and inputs verified at the TV 2026-11-12. Needs a remote_transmitter.
+button:
+  # Power (discrete On/Off verified 2026-11-12; 0x08 is the remote's toggle)
+  - platform: template
+    name: "Dads TV: Power On"
+    icon: 'mdi:power'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x3BC4  # cmd 0xC4
+  - platform: template
+    name: "Dads TV: Power Off"
+    icon: 'mdi:power-off'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x3AC5  # cmd 0xC5
+  - platform: template
+    name: "Dads TV: Power Toggle"
+    icon: 'mdi:power-cycle'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF708  # cmd 0x08
+  # Inputs (discrete verified 2026-11-12): Steam Deck on HDMI 1, Apple TV on HDMI 2
+  - platform: template
+    name: "Dads TV: Steam Deck"
+    icon: 'mdi:steam'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x31CE  # cmd 0xCE
+  - platform: template
+    name: "Dads TV: Apple TV"
+    icon: 'mdi:apple'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x33CC  # cmd 0xCC
+  - platform: template
+    name: "Dads TV: Input HDMI 1"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x31CE  # cmd 0xCE
+  - platform: template
+    name: "Dads TV: Input HDMI 2"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x33CC  # cmd 0xCC
+  - platform: template
+    name: "Dads TV: Input HDMI 3"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x16E9  # cmd 0xE9
+  - platform: template
+    name: "Dads TV: Input Antenna"
+    icon: 'mdi:antenna'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x29D6  # cmd 0xD6
+  - platform: template
+    name: "Dads TV: Source"
+    icon: 'mdi:import'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF40B  # cmd 0x0B
+  # Volume and channel (captured from the remote 2026-11-11)
+  - platform: template
+    name: "Dads TV: Volume Up"
+    icon: 'mdi:volume-plus'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFD02  # cmd 0x02
+  - platform: template
+    name: "Dads TV: Volume Down"
+    icon: 'mdi:volume-minus'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFC03  # cmd 0x03
+  - platform: template
+    name: "Dads TV: Mute"
+    icon: 'mdi:volume-mute'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF609  # cmd 0x09
+  - platform: template
+    name: "Dads TV: Channel Up"
+    icon: 'mdi:chevron-up'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFF00  # cmd 0x00
+  - platform: template
+    name: "Dads TV: Channel Down"
+    icon: 'mdi:chevron-down'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFE01  # cmd 0x01
+  # Navigation (captured from the remote; Exit verified at the TV)
+  - platform: template
+    name: "Dads TV: Up"
+    icon: 'mdi:arrow-up-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xBF40  # cmd 0x40
+  - platform: template
+    name: "Dads TV: Down"
+    icon: 'mdi:arrow-down-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xBE41  # cmd 0x41
+  - platform: template
+    name: "Dads TV: Left"
+    icon: 'mdi:arrow-left-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF807  # cmd 0x07
+  - platform: template
+    name: "Dads TV: Right"
+    icon: 'mdi:arrow-right-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF906  # cmd 0x06
+  - platform: template
+    name: "Dads TV: OK"
+    icon: 'mdi:gesture-tap-button'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xBB44  # cmd 0x44
+  - platform: template
+    name: "Dads TV: Back"
+    icon: 'mdi:keyboard-return'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xD728  # cmd 0x28
+  - platform: template
+    name: "Dads TV: Exit"
+    icon: 'mdi:keyboard-esc'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA45B  # cmd 0x5B
+  - platform: template
+    name: "Dads TV: Home"
+    icon: 'mdi:home'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x837C  # cmd 0x7C
+  - platform: template
+    name: "Dads TV: Settings"
+    icon: 'mdi:menu'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xBC43  # cmd 0x43
+  # Playback (verified: reaches the Apple TV over HDMI-CEC)
+  - platform: template
+    name: "Dads TV: Play"
+    icon: 'mdi:play'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x4FB0  # cmd 0xB0
+  - platform: template
+    name: "Dads TV: Pause"
+    icon: 'mdi:pause'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x45BA  # cmd 0xBA
+  # Menus (verified: each opens a menu, not a direct action)
+  - platform: template
+    name: "Dads TV: Sleep Timer"
+    icon: 'mdi:sleep'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF10E  # cmd 0x0E
+  - platform: template
+    name: "Dads TV: Energy Saving"
+    icon: 'mdi:leaf'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x6A95  # cmd 0x95
