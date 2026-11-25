@@ -1,0 +1,39 @@
+---
+# Dads room IR blaster (Lolin S2 mini on IR carrier rev B), permanent install.
+# Two-LED IR module in socket B (underside) on GPIO18, module VCC on VBUS 5 V.
+# Takes over the dads TV buttons from infrared-bench-transmitter.
+substitutions:
+  esp32_variant: esp32s2
+  name: dads-media-controller
+  friendly_name: Dads Media Controller
+  ip_address: 10.3.2.184
+  mdi_icon: 'mdi:remote'
+  # Pin ESP32 platform WiFi defaults (common/wifi.yaml defaults to ESP8266 values)
+  wifi_output_power: "20.5"
+  wifi_power_save_mode: "LIGHT"
+
+packages:
+  api: !include common/api.yaml
+  common-elements: !include common/common-elements.yaml
+  common-esp32: !include common/common-esp32.yaml
+  esphome: !include common/esphome.yaml
+  logger: !include common/logger.yaml
+  ota: !include common/ota.yaml
+  time: !include common/time.yaml
+  web: !include common/web-server.yaml
+  wifi: !include common/wifi.yaml
+  ir-dads-tv: !include common/infrared/ir-dads-tv.yaml
+  ir-send: !include common/infrared/ir-send-actions.yaml
+
+esphome:
+  area: 'Dads'
+
+esp32:
+  variant: ${esp32_variant}
+  framework:
+    type: esp-idf
+
+remote_transmitter:
+  pin: GPIO18
+  carrier_duty_percent: 50%
+  id: ir_transmitter
