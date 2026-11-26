@@ -360,3 +360,86 @@ in_bed_dad:
     data: {}
   alias: In Bed - Dad
   description: ''
+appletv_command:
+  alias: Apple TV Command
+  description: >-
+    Send one remote command to any Apple TV. Pass the Apple TV's remote entity
+    (remote.<room>) and a command. Power commands go to the media_player on the
+    same device. Built for Lovelace remote cards: one script for every Apple TV.
+  icon: mdi:apple
+  mode: parallel
+  max: 20
+  fields:
+    remote:
+      name: Remote
+      description: The Apple TV's remote entity.
+      required: true
+      example: remote.master
+      selector:
+        entity:
+          filter:
+          - integration: apple_tv
+            domain: remote
+    command:
+      name: Command
+      description: >-
+        A pyatv remote command, or a macro: app_controls (home twice),
+        control_center (home held), turn_on, turn_off.
+      required: true
+      example: select
+      selector:
+        select:
+          custom_value: true
+          options:
+          - up
+          - down
+          - left
+          - right
+          - select
+          - menu
+          - home
+          - top_menu
+          - app_controls
+          - control_center
+          - play_pause
+          - skip_forward
+          - skip_backward
+          - volume_up
+          - volume_down
+          - turn_on
+          - turn_off
+  sequence:
+  - choose:
+    - conditions: "{{ command == 'turn_on' }}"
+      sequence:
+      - action: media_player.turn_on
+        target:
+          device_id: "{{ device_id(remote) }}"
+    - conditions: "{{ command == 'turn_off' }}"
+      sequence:
+      - action: media_player.turn_off
+        target:
+          device_id: "{{ device_id(remote) }}"
+    - conditions: "{{ command == 'app_controls' }}"
+      sequence:
+      - action: remote.send_command
+        target:
+          entity_id: "{{ remote }}"
+        data:
+          command:
+          - home
+          - home
+          delay_secs: 0.2
+    - conditions: "{{ command == 'control_center' }}"
+      sequence:
+      - action: remote.send_command
+        target:
+          entity_id: "{{ remote }}"
+        data:
+          command: home_hold
+    default:
+    - action: remote.send_command
+      target:
+        entity_id: "{{ remote }}"
+      data:
+        command: "{{ command }}"
