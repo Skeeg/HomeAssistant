@@ -14,56 +14,57 @@ button:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
           command: 0xF708  # cmd 0x08, verified (power sensor)
-  # Inputs: discrete codes captured from the Harmony 2026-11-25. Apple TV is on HDMI 1.
+  # Inputs: only Input TV (0x1D) switches directly. The HDMI/Component/AV codes are the Hisense
+  # Prosumer discrete set (0x74-0x82); this set ignores them. A full 0x00-0xEF sweep found no others.
   - platform: template
     name: "Gym TV: Apple TV"
     icon: 'mdi:apple'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x837C  # cmd 0x7C, verified (Harmony capture 2026-11-25)
+          command: 0x837C  # cmd 0x7C, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input HDMI 1"
     icon: 'mdi:video-input-hdmi'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x837C  # cmd 0x7C, verified (Harmony capture 2026-11-25)
+          command: 0x837C  # cmd 0x7C, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input HDMI 2"
     icon: 'mdi:video-input-hdmi'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x827D  # cmd 0x7D, verified (Harmony capture 2026-11-25)
+          command: 0x827D  # cmd 0x7D, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input HDMI 3"
     icon: 'mdi:video-input-hdmi'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x817E  # cmd 0x7E, verified (Harmony capture 2026-11-25)
+          command: 0x817E  # cmd 0x7E, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input Component"
     icon: 'mdi:video-input-component'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x8679  # cmd 0x79, verified (Harmony capture 2026-11-25)
+          command: 0x8679  # cmd 0x79, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input AV"
     icon: 'mdi:video-input-component'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0x8976  # cmd 0x76, verified (Harmony capture 2026-11-25)
+          command: 0x8976  # cmd 0x76, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
   - platform: template
     name: "Gym TV: Input TV"
     icon: 'mdi:television-classic'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xE21D  # cmd 0x1D, verified (Harmony capture 2026-11-25)
+          command: 0xE21D  # cmd 0x1D, verified at the TV 2026-11-26
   - platform: template
     name: "Gym TV: Input"
     icon: 'mdi:import'
@@ -130,6 +131,13 @@ button:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
           command: 0xE41B  # cmd 0x1B, verified (Harmony capture 2026-11-25)
+  - platform: template
+    name: "Gym TV: Media"
+    icon: 'mdi:folder-play'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF20D  # cmd 0x0D, verified at the TV 2026-11-26 (Photo/Music/Movie browser)
   # Navigation (the Harmony's Home key sends Back 0x04)
   - platform: template
     name: "Gym TV: Menu"
@@ -137,7 +145,7 @@ button:
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xB54A  # cmd 0x4A, verified (Harmony capture 2026-11-25)
+          command: 0xBC43  # cmd 0x43, verified at the TV 2026-11-26 (0x4A from the Harmony does nothing)
   - platform: template
     name: "Gym TV: Up"
     icon: 'mdi:arrow-up-bold'
@@ -179,7 +187,7 @@ button:
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xFB04  # cmd 0x04, verified (Harmony capture 2026-11-25)
+          command: 0xFB04  # cmd 0x04, verified at the TV 2026-11-26 (closes an open menu)
   - platform: template
     name: "Gym TV: Exit"
     icon: 'mdi:exit-to-app'
