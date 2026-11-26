@@ -1,18 +1,80 @@
 ---
 # Basement TV: older Vizio (model not yet read off the set), NEC address 0x04 (frame 0xFB04),
-# 8-bit commands. Every Vizio file in Flipper-IRDB (14) uses this address. All buttons are
-# candidates until verified at the TV. Needs a remote_transmitter.
+# 8-bit commands. Every Vizio file in Flipper-IRDB (14) uses this address. 'candidate' = from
+# the databases, not yet confirmed at this set. Needs a remote_transmitter.
 button:
-  # Power: toggle. No discrete On/Off in the databases.
+  # Power: discrete On 0x2A and Off 0x25 found by sweep 2026-11-26 (repeat presses hold state).
+  - platform: template
+    name: "Basement TV: Power On"
+    icon: 'mdi:power'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xD52A  # cmd 0x2A, verified at the TV 2026-11-26, discrete
+  - platform: template
+    name: "Basement TV: Power Off"
+    icon: 'mdi:power-off'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xDA25  # cmd 0x25, verified at the TV 2026-11-26, discrete
   - platform: template
     name: "Basement TV: Power Toggle"
     icon: 'mdi:power-cycle'
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xF708  # cmd 0x08, candidate (Flipper-IRDB Vizio consensus), 11 files
-  # Input: cycle key. Discrete candidates to try with send_nec_8bit (address 0x04):
-  #   older E190VA: TV 0xD6, AV 0x51, Comp 0x5A, HDMI 0xC6; newer V405: Comp 0x71, HDMI 1-3 0x81-0x83
+          command: 0xF708  # cmd 0x08, verified at the TV 2026-11-26
+  # Inputs: discrete (V405-style table) unless noted. 0xC6 cycles the HDMI inputs.
+  - platform: template
+    name: "Basement TV: Input HDMI 1"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x7E81  # cmd 0x81, verified at the TV 2026-11-26 (Apple TV)
+  - platform: template
+    name: "Basement TV: Input HDMI 2"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x7D82  # cmd 0x82, verified at the TV 2026-11-26 (Steam Deck)
+  - platform: template
+    name: "Basement TV: Input HDMI 3"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x7C83  # cmd 0x83, verified at the TV 2026-11-26
+  - platform: template
+    name: "Basement TV: Input HDMI 4"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x7B84  # cmd 0x84, verified at the TV 2026-11-26
+  - platform: template
+    name: "Basement TV: Input TV"
+    icon: 'mdi:television-classic'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x29D6  # cmd 0xD6, verified at the TV 2026-11-26
+  - platform: template
+    name: "Basement TV: Input Component"
+    icon: 'mdi:video-input-component'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA55A  # cmd 0x5A, verified at the TV 2026-11-26
+  - platform: template
+    name: "Basement TV: HDMI Cycle"
+    icon: 'mdi:video-input-hdmi'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x39C6  # cmd 0xC6, verified at the TV 2026-11-26, cycles HDMI 1-4
   - platform: template
     name: "Basement TV: Input"
     icon: 'mdi:import'
@@ -20,6 +82,21 @@ button:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
           command: 0xD02F  # cmd 0x2F, candidate (Flipper-IRDB Vizio consensus), 10 files
+  # App keys: wake the TV and launch the app (verified 2026-11-26)
+  - platform: template
+    name: "Basement TV: Amazon"
+    icon: 'mdi:shopping'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x15EA  # cmd 0xEA, verified at the TV 2026-11-26, wakes the set
+  - platform: template
+    name: "Basement TV: iHeartRadio"
+    icon: 'mdi:radio'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0x11EE  # cmd 0xEE, verified at the TV 2026-11-26, wakes the set
   # Volume and channel
   - platform: template
     name: "Basement TV: Volume Up"
