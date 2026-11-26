@@ -651,7 +651,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -682,7 +683,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -713,7 +715,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -744,7 +747,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -775,7 +779,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -806,7 +811,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -837,7 +843,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
@@ -868,7 +875,8 @@
                     "action": "none"
                   },
                   "grid_options": {
-                    "columns": 3
+                    "columns": 3,
+                    "rows": "auto"
                   },
                   "tap_action": {
                     "action": "perform-action",
