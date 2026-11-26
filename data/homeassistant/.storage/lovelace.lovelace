@@ -633,6 +633,204 @@
           "sections": [
             {
               "type": "grid",
+              "column_span": 4,
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Room",
+                  "heading_style": "title",
+                  "icon": "mdi:remote-tv"
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Great Room",
+                  "icon": "mdi:radiobox-marked",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Great Room"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state": "Great Room"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Great Room",
+                  "icon": "mdi:radiobox-blank",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Great Room"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state_not": "Great Room"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Master",
+                  "icon": "mdi:radiobox-marked",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Master"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state": "Master"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Master",
+                  "icon": "mdi:radiobox-blank",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Master"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state_not": "Master"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Dads",
+                  "icon": "mdi:radiobox-marked",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Dads"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state": "Dads"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "show_name": true,
+                  "show_icon": true,
+                  "name": "Dads",
+                  "icon": "mdi:radiobox-blank",
+                  "icon_height": "40px",
+                  "hold_action": {
+                    "action": "none"
+                  },
+                  "grid_options": {
+                    "columns": 4
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_select.select_option",
+                    "target": {
+                      "entity_id": "input_select.tv_remote_room"
+                    },
+                    "data": {
+                      "option": "Dads"
+                    }
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state_not": "Dads"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
               "cards": [
                 {
                   "type": "heading",
@@ -642,11 +840,25 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.main_tv"
+                  "entity": "switch.main_tv",
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state": "Great Room"
+                    }
+                  ]
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.master_tv"
+                  "entity": "switch.master_tv",
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_select.tv_remote_room",
+                      "state": "Master"
+                    }
+                  ]
                 }
               ]
             },
@@ -727,6 +939,13 @@
                     }
                   ]
                 }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Great Room"
+                }
               ]
             },
             {
@@ -799,6 +1018,13 @@
                       ]
                     }
                   ]
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Great Room"
                 }
               ]
             },
@@ -1045,6 +1271,13 @@
                     }
                   ]
                 }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Great Room"
+                }
               ]
             },
             {
@@ -1107,6 +1340,13 @@
                       "entity": "button.media_controller_wemod1_soundbar_nintendo"
                     }
                   ]
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Great Room"
                 }
               ]
             },
@@ -1244,6 +1484,13 @@
                     }
                   ]
                 }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Great Room"
+                }
               ]
             },
             {
@@ -1356,6 +1603,13 @@
                 {
                   "type": "tile",
                   "entity": "switch.mister_pi"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Master"
                 }
               ]
             },
@@ -1602,6 +1856,13 @@
                     }
                   ]
                 }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Master"
+                }
               ]
             },
             {
@@ -1717,6 +1978,13 @@
                       "entity": "button.dads_media_controller_dads_tv_volume_up"
                     }
                   ]
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Dads"
                 }
               ]
             },
@@ -1957,6 +2225,13 @@
                       }
                     }
                   ]
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_select.tv_remote_room",
+                  "state": "Dads"
                 }
               ]
             }
