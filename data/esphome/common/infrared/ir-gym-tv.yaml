@@ -1,0 +1,96 @@
+---
+# Gym TV: Sharp LC-40Q3070U (Hisense-built), NEC address 0x04 (frame 0xFB04), 8-bit commands.
+# Status per button: verified = seen on the TV or power sensor; candidate = from code
+# databases (Flipper-IRDB Sharp Roku / Hisense tables), not yet fired at this set.
+# Codes with conflicting sources (Home, Settings, Sleep, Pause) are left out; try them
+# with the esphome.<device>_send_nec_8bit action first. Needs a remote_transmitter.
+button:
+  # Power: toggle only, no discrete On/Off exists (profiled 2026-10-10/19). Leave >= 20 s
+  # between power sends (boot lockout). 'Ensure on/off' belongs in HA, gated on a power sensor.
+  - platform: template
+    name: "Gym TV: Power Toggle"
+    icon: 'mdi:power-cycle'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF708  # cmd 0x08, verified (power sensor)
+  # Volume
+  - platform: template
+    name: "Gym TV: Volume Up"
+    icon: 'mdi:volume-plus'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFD02  # cmd 0x02, verified (eye)
+  - platform: template
+    name: "Gym TV: Volume Down"
+    icon: 'mdi:volume-minus'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFC03  # cmd 0x03, verified (eye, capture)
+  - platform: template
+    name: "Gym TV: Mute"
+    icon: 'mdi:volume-mute'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF609  # cmd 0x09, candidate
+  # Input: no discrete HDMI codes known; 0x0B cycles the source list
+  - platform: template
+    name: "Gym TV: Input"
+    icon: 'mdi:import'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF40B  # cmd 0x0B, candidate
+  # Navigation
+  - platform: template
+    name: "Gym TV: Up"
+    icon: 'mdi:arrow-up-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA956  # cmd 0x56, candidate
+  - platform: template
+    name: "Gym TV: Down"
+    icon: 'mdi:arrow-down-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA857  # cmd 0x57, candidate
+  - platform: template
+    name: "Gym TV: Left"
+    icon: 'mdi:arrow-left-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA758  # cmd 0x58, candidate
+  - platform: template
+    name: "Gym TV: Right"
+    icon: 'mdi:arrow-right-bold'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA659  # cmd 0x59, candidate
+  - platform: template
+    name: "Gym TV: OK"
+    icon: 'mdi:checkbox-blank-circle-outline'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA55A  # cmd 0x5A, candidate
+  - platform: template
+    name: "Gym TV: Back"
+    icon: 'mdi:arrow-u-left-top'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFB04  # cmd 0x04, candidate
+  - platform: template
+    name: "Gym TV: Exit"
+    icon: 'mdi:exit-to-app'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xB24D  # cmd 0x4D, candidate
