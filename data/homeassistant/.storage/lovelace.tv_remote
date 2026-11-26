@@ -1436,6 +1436,52 @@
                           "tap_action": {
                             "action": "toggle"
                           },
+                          "name": "Apple TV",
+                          "icon": "mdi:apple",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_apple_tv"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "HDMI 2",
+                          "icon": "mdi:video-input-hdmi",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_input_hdmi_2"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "HDMI 3",
+                          "icon": "mdi:video-input-hdmi",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_input_hdmi_3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
                           "name": "TV Volume Down",
                           "icon": "mdi:volume-minus",
                           "icon_height": "50px",
@@ -1730,10 +1776,10 @@
                           "tap_action": {
                             "action": "toggle"
                           },
-                          "name": "Back",
-                          "icon": "mdi:arrow-u-left-top",
+                          "name": "Menu",
+                          "icon": "mdi:menu",
                           "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_back"
+                          "entity": "button.gym_media_controller_gym_tv_menu"
                         },
                         {
                           "show_name": true,
@@ -1815,6 +1861,18 @@
                     {
                       "type": "horizontal-stack",
                       "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Back",
+                          "icon": "mdi:arrow-u-left-top",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_back"
+                        },
                         {
                           "show_name": true,
                           "show_icon": true,
