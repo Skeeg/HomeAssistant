@@ -2612,7 +2612,8 @@
                           "command": "app_controls"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2633,7 +2634,8 @@
                           "command": "up"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2654,7 +2656,8 @@
                           "command": "control_center"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     }
                   ]
                 },
@@ -2680,7 +2683,8 @@
                           "command": "left"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2701,7 +2705,8 @@
                           "command": "down"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2722,7 +2727,8 @@
                           "command": "right"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     }
                   ]
                 },
@@ -2748,7 +2754,8 @@
                           "command": "menu"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2769,7 +2776,8 @@
                           "command": "select"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     }
                   ]
                 },
@@ -2795,7 +2803,8 @@
                           "command": "volume_down"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     },
                     {
                       "type": "entity-button",
@@ -2816,7 +2825,8 @@
                           "command": "volume_up"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.gym"
                     }
                   ]
                 }
