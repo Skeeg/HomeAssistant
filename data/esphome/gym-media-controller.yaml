@@ -1,7 +1,6 @@
 ---
 # Gym IR blaster (Lolin S2 mini on IR carrier rev B), permanent install.
-# IR module assumed in socket B (underside) on GPIO18, as on dads-media-controller.
-# If the module sits in socket A (top), change the remote_transmitter pin to GPIO16.
+# IR module in socket A (top) on GPIO16 (confirmed by Ryan 2026-11-25; reflashed and working).
 substitutions:
   esp32_variant: esp32s2
   name: gym-media-controller
@@ -34,6 +33,6 @@ esp32:
     type: esp-idf
 
 remote_transmitter:
-  pin: GPIO18
+  pin: GPIO16
   carrier_duty_percent: 50%
   id: ir_transmitter
