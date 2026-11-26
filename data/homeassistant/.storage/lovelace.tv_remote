@@ -1502,6 +1502,86 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Channel Down",
+                          "icon": "mdi:menu-down",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_channel_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Channel Up",
+                          "icon": "mdi:menu-up",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_channel_up"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Picture Mode",
+                          "icon": "mdi:image-edit",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_picture_mode"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Sound Mode",
+                          "icon": "mdi:surround-sound",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_sound_mode"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Sleep",
+                          "icon": "mdi:timer-outline",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_sleep_timer"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },

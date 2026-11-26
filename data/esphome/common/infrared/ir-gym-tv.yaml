@@ -92,7 +92,44 @@ button:
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xF609  # cmd 0x09, candidate
+          command: 0xF609  # cmd 0x09, verified (Harmony capture 2026-11-25)
+  # Channels
+  - platform: template
+    name: "Gym TV: Channel Up"
+    icon: 'mdi:menu-up'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFF00  # cmd 0x00, verified (Harmony capture 2026-11-25)
+  - platform: template
+    name: "Gym TV: Channel Down"
+    icon: 'mdi:menu-down'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFE01  # cmd 0x01, verified (Harmony capture 2026-11-25)
+  # Picture, sound, sleep
+  - platform: template
+    name: "Gym TV: Picture Mode"
+    icon: 'mdi:image-edit'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xFA05  # cmd 0x05, verified (Harmony capture 2026-11-25)
+  - platform: template
+    name: "Gym TV: Sound Mode"
+    icon: 'mdi:surround-sound'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF906  # cmd 0x06, verified (Harmony capture 2026-11-25)
+  - platform: template
+    name: "Gym TV: Sleep Timer"
+    icon: 'mdi:timer-outline'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xE41B  # cmd 0x1B, verified (Harmony capture 2026-11-25)
   # Navigation (the Harmony's Home key sends Back 0x04)
   - platform: template
     name: "Gym TV: Menu"
