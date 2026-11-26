@@ -2340,7 +2340,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_power_toggle"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_power_toggle"
                     },
                     {
                       "type": "button",
@@ -2359,7 +2360,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_input"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_input"
                     }
                   ]
                 },
@@ -2383,7 +2385,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_volume_down"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_volume_down"
                     },
                     {
                       "type": "button",
@@ -2402,7 +2405,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_mute"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_mute"
                     },
                     {
                       "type": "button",
@@ -2421,7 +2425,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_volume_up"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_volume_up"
                     }
                   ]
                 },
@@ -2445,7 +2450,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_back"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_back"
                     },
                     {
                       "type": "button",
@@ -2464,7 +2470,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_up"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_up"
                     },
                     {
                       "type": "button",
@@ -2483,7 +2490,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_exit"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_exit"
                     }
                   ]
                 },
@@ -2507,7 +2515,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_left"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_left"
                     },
                     {
                       "type": "button",
@@ -2526,7 +2535,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_ok"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_ok"
                     },
                     {
                       "type": "button",
@@ -2545,7 +2555,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_right"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_right"
                     }
                   ]
                 },
@@ -2569,7 +2580,8 @@
                           "entity_id": "button.gym_media_controller_gym_tv_down"
                         },
                         "data": {}
-                      }
+                      },
+                      "entity": "button.gym_media_controller_gym_tv_down"
                     }
                   ]
                 }
