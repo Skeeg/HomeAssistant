@@ -1385,271 +1385,75 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading_style": "subtitle",
-                  "heading": "Gym Sharp TV (IR)"
+                  "icon": "mdi:remote",
+                  "heading": "Remote Controls (IR)",
+                  "heading_style": "subtitle"
                 },
                 {
-                  "type": "horizontal-stack",
+                  "type": "vertical-stack",
                   "cards": [
                     {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Power Toggle",
-                      "icon": "mdi:power-cycle",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_power_toggle"
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Power Toggle",
+                          "icon": "mdi:power-cycle",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_power_toggle"
                         },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_power_toggle"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Input",
-                      "icon": "mdi:import",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_input"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_input"
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Input",
+                          "icon": "mdi:import",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_input"
+                        }
+                      ]
                     }
                   ]
                 },
                 {
-                  "type": "horizontal-stack",
+                  "type": "vertical-stack",
                   "cards": [
                     {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "TV Volume Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_volume_down"
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Volume Down",
+                          "icon": "mdi:volume-minus",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_volume_down"
                         },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_volume_down"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Mute",
-                      "icon": "mdi:volume-mute",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_mute"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_mute"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "TV Volume Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_volume_up"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_volume_up"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Back",
-                      "icon": "mdi:arrow-u-left-top",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_back"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_back"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_up"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_up"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Exit",
-                      "icon": "mdi:exit-to-app",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_exit"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_exit"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_left"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_left"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "OK",
-                      "icon": "mdi:checkbox-blank-circle-outline",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_ok"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_ok"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_right"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_right"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "button.press",
-                        "target": {
-                          "entity_id": "button.gym_media_controller_gym_tv_down"
-                        },
-                        "data": {}
-                      },
-                      "entity": "button.gym_media_controller_gym_tv_down"
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Volume Up",
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_volume_up"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -1900,6 +1704,142 @@
                         "target": {}
                       },
                       "entity": "remote.gym"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Gym Sharp TV (IR)",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Back",
+                          "icon": "mdi:arrow-u-left-top",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_back"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Up",
+                          "icon": "mdi:arrow-up-bold",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_up"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "OK",
+                          "icon": "mdi:gesture-tap-button",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_ok"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Left",
+                          "icon": "mdi:arrow-left-bold",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_left"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Down",
+                          "icon": "mdi:arrow-down-bold",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Right",
+                          "icon": "mdi:arrow-right-bold",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_right"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Exit",
+                          "icon": "mdi:keyboard-esc",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_exit"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Mute",
+                          "icon": "mdi:volume-mute",
+                          "icon_height": "50px",
+                          "entity": "button.gym_media_controller_gym_tv_mute"
+                        }
+                      ]
                     }
                   ]
                 }
