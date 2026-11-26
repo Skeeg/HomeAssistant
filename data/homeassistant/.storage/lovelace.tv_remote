@@ -1984,6 +1984,426 @@
               ]
             }
           ]
+        },
+        {
+          "type": "sections",
+          "title": "Basement",
+          "path": "basement",
+          "badges": [],
+          "cards": [],
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "icon": "mdi:remote",
+                  "heading": "Remote Controls (IR)",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Power Off",
+                          "icon": "mdi:power-off",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_power_off"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Power On",
+                          "icon": "mdi:power",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_power_on"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Apple TV",
+                          "icon": "mdi:apple",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_1"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Steam Deck",
+                          "icon": "mdi:steam",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_2"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "HDMI 3",
+                          "icon": "mdi:video-input-hdmi",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "HDMI 4",
+                          "icon": "mdi:video-input-hdmi",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_4"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Component",
+                          "icon": "mdi:video-input-component",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_component"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV",
+                          "icon": "mdi:television-classic",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_input_tv"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Volume Down",
+                          "icon": "mdi:volume-minus",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_volume_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Mute",
+                          "icon": "mdi:volume-mute",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_mute"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "TV Volume Up",
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_volume_up"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Channel Down",
+                          "icon": "mdi:menu-down",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_channel_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Channel Up",
+                          "icon": "mdi:menu-up",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_channel_up"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Basement Vizio TV (IR)",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Menu",
+                          "icon": "mdi:menu",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_menu"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Up",
+                          "icon": "mdi:arrow-up-bold",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_up"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "OK",
+                          "icon": "mdi:gesture-tap-button",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_ok"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Left",
+                          "icon": "mdi:arrow-left-bold",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_left"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Down",
+                          "icon": "mdi:arrow-down-bold",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Right",
+                          "icon": "mdi:arrow-right-bold",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_right"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Back",
+                          "icon": "mdi:arrow-u-left-top",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_back"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Exit",
+                          "icon": "mdi:keyboard-esc",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_exit"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Info",
+                          "icon": "mdi:information-outline",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_info"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Picture Mode",
+                          "icon": "mdi:image-edit",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_picture_mode"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Aspect",
+                          "icon": "mdi:aspect-ratio",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_aspect"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "name": "Sleep",
+                          "icon": "mdi:timer-outline",
+                          "icon_height": "50px",
+                          "entity": "button.basement_media_controller_basement_tv_sleep_timer"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
