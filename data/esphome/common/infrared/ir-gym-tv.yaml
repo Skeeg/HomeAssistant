@@ -14,50 +14,53 @@ button:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
           command: 0xF708  # cmd 0x08, verified (power sensor)
-  # Inputs: only Input TV (0x1D) switches directly. The HDMI/Component/AV codes are the Hisense
-  # Prosumer discrete set (0x74-0x82); this set ignores them. A full 0x00-0xEF sweep found no others.
+  # Inputs: this set has no discrete HDMI/Component/AV codes. Swept 2026-11-26: NEC 0x04 and
+  # NECext 00BF 0x00-0xFF, plus the input keys of NECext 8605 and 007F; the Hisense Prosumer
+  # discrete set (0x74-0x82, what the Harmony sends) is ignored. Only Input TV (0x1D) is direct.
+  # The others are macros via gym_tv_select_input: TV, Input list, Down n, OK. Verified 2026-11-26.
+  # Source list order from TV: TV(0) AV(1) Component(2) HDMI1(3) HDMI2(4) HDMI3(5).
   - platform: template
     name: "Gym TV: Apple TV"
     icon: 'mdi:apple'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x837C  # cmd 0x7C, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 3
   - platform: template
     name: "Gym TV: Input HDMI 1"
     icon: 'mdi:video-input-hdmi'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x837C  # cmd 0x7C, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 3
   - platform: template
     name: "Gym TV: Input HDMI 2"
     icon: 'mdi:video-input-hdmi'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x827D  # cmd 0x7D, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 4
   - platform: template
     name: "Gym TV: Input HDMI 3"
     icon: 'mdi:video-input-hdmi'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x817E  # cmd 0x7E, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 5
   - platform: template
     name: "Gym TV: Input Component"
     icon: 'mdi:video-input-component'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x8679  # cmd 0x79, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 2
   - platform: template
     name: "Gym TV: Input AV"
     icon: 'mdi:video-input-component'
     on_press:
-      - remote_transmitter.transmit_nec:
-          address: 0xFB04
-          command: 0x8976  # cmd 0x76, Hisense Prosumer discrete code from the Harmony; this set ignores it (tested 2026-11-26)
+      - script.execute:
+          id: gym_tv_select_input
+          downs: 1
   - platform: template
     name: "Gym TV: Input TV"
     icon: 'mdi:television-classic'
@@ -71,7 +74,7 @@ button:
     on_press:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
-          command: 0xF40B  # cmd 0x0B, candidate (source cycle)
+          command: 0xF40B  # cmd 0x0B, verified at the TV 2026-11-26 (opens the source list)
   # Volume
   - platform: template
     name: "Gym TV: Volume Up"
@@ -195,3 +198,30 @@ button:
       - remote_transmitter.transmit_nec:
           address: 0xFB04
           command: 0xB24D  # cmd 0x4D, verified (Harmony capture 2026-11-25)
+
+script:
+  # Select an input from the source list: Input TV first so the list always opens on TV,
+  # then Input, Down x downs, OK. Timings verified at the TV 2026-11-26.
+  - id: gym_tv_select_input
+    mode: restart
+    parameters:
+      downs: int
+    then:
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xE21D  # Input TV
+      - delay: 2500ms
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xF40B  # Input (source list)
+      - delay: 1200ms
+      - repeat:
+          count: !lambda 'return downs;'
+          then:
+            - remote_transmitter.transmit_nec:
+                address: 0xFB04
+                command: 0xA857  # Down
+            - delay: 500ms
+      - remote_transmitter.transmit_nec:
+          address: 0xFB04
+          command: 0xA55A  # OK
