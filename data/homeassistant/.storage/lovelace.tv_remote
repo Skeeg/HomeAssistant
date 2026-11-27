@@ -1161,7 +1161,8 @@
                           "command": "app_controls"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1182,7 +1183,8 @@
                           "command": "up"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1203,7 +1205,8 @@
                           "command": "control_center"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     }
                   ]
                 },
@@ -1229,7 +1232,8 @@
                           "command": "left"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1250,7 +1254,8 @@
                           "command": "down"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1271,7 +1276,8 @@
                           "command": "right"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     }
                   ]
                 },
@@ -1297,7 +1303,8 @@
                           "command": "menu"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1318,7 +1325,8 @@
                           "command": "select"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     }
                   ]
                 },
@@ -1344,7 +1352,8 @@
                           "command": "volume_down"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     },
                     {
                       "type": "entity-button",
@@ -1365,7 +1374,8 @@
                           "command": "volume_up"
                         },
                         "target": {}
-                      }
+                      },
+                      "entity": "remote.dads"
                     }
                   ]
                 }
