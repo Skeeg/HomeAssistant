@@ -2404,6 +2404,524 @@
               ]
             }
           ]
+        },
+        {
+          "type": "sections",
+          "title": "Austin",
+          "path": "austin",
+          "badges": [],
+          "cards": [],
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Austin Apple TV",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "App Control",
+                      "icon": "mdi:microsoft-xbox-controller-view",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "app_controls"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Up",
+                      "icon": "mdi:arrow-up-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "up"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Control Center",
+                      "icon": "mdi:cast-audio-variant",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "control_center"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Left",
+                      "icon": "mdi:arrow-left-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "left"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Down",
+                      "icon": "mdi:arrow-down-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "down"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Right",
+                      "icon": "mdi:arrow-right-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "right"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Menu",
+                      "icon": "mdi:menu",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "menu"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Select",
+                      "icon": "mdi:keyboard-return",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "select"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Vol Down",
+                      "icon": "mdi:volume-minus",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "volume_down"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Vol Up",
+                      "icon": "mdi:volume-plus",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.austin",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.austin",
+                          "command": "volume_up"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sections",
+          "title": "Lily",
+          "path": "lily",
+          "badges": [],
+          "cards": [],
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Lily Apple TV",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "App Control",
+                      "icon": "mdi:microsoft-xbox-controller-view",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "app_controls"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Up",
+                      "icon": "mdi:arrow-up-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "up"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Control Center",
+                      "icon": "mdi:cast-audio-variant",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "control_center"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Left",
+                      "icon": "mdi:arrow-left-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "left"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Down",
+                      "icon": "mdi:arrow-down-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "down"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Right",
+                      "icon": "mdi:arrow-right-bold",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "right"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Menu",
+                      "icon": "mdi:menu",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "menu"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Select",
+                      "icon": "mdi:keyboard-return",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "select"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Vol Down",
+                      "icon": "mdi:volume-minus",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "volume_down"
+                        },
+                        "target": {}
+                      }
+                    },
+                    {
+                      "type": "entity-button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "name": "Vol Up",
+                      "icon": "mdi:volume-plus",
+                      "icon_height": "50px",
+                      "state_color": false,
+                      "hold_action": {
+                        "action": "none"
+                      },
+                      "entity": "remote.lily",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "script.appletv_command",
+                        "data": {
+                          "remote": "remote.lily",
+                          "command": "volume_up"
+                        },
+                        "target": {}
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
