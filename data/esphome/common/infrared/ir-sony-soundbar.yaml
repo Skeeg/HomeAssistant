@@ -1,9 +1,12 @@
-button:  
+# Sony soundbar. Sends on the remote_transmitter named by the soundbar_transmitter
+# substitution (ir_transmitter on single-transmitter devices).
+button:
   - platform: template
     name: "SoundBar: Power On"
     icon: 'mdi:power'
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x3A0C  
           nbits: 15
           repeat:
@@ -13,6 +16,7 @@ button:
     icon: 'mdi:power-off'
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x7A0C  
           nbits: 15
           repeat:
@@ -22,6 +26,7 @@ button:
     icon: 'mdi:volume-plus'
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x240C  
           nbits: 15
           repeat:
@@ -31,6 +36,7 @@ button:
     icon: 'mdi:volume-minus'
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x640C  
           nbits: 15
           repeat:
@@ -40,6 +46,7 @@ button:
     icon: "mdi:apple"
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x08114  
           nbits: 20
           repeat:
@@ -49,6 +56,7 @@ button:
     icon: "mdi:steam"
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x88114  
           nbits: 20
           repeat:
@@ -58,6 +66,7 @@ button:
     icon: 'mdi:nintendo-switch'
     on_press:
       - remote_transmitter.transmit_sony:
+          transmitter_id: ${soundbar_transmitter}
           data: 0x48114
           nbits: 20
           repeat:

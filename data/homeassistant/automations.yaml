@@ -236,7 +236,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_main_tv_power_off
+      - button.family_media_controller_main_tv_power_off
   - delay:
       hours: 0
       minutes: 0
@@ -247,7 +247,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_main_tv_power_off
+      - button.family_media_controller_main_tv_power_off
   - action: media_player.turn_off
     metadata: {}
     data: {}
@@ -281,7 +281,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_main_tv_power_on
+      - button.family_media_controller_main_tv_power_on
     enabled: true
   - delay:
       hours: 0
@@ -293,7 +293,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_soundbar_power_on
+      - button.family_media_controller_soundbar_power_on
     enabled: true
   - delay:
       hours: 0
@@ -305,7 +305,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_main_tv_power_on
+      - button.family_media_controller_main_tv_power_on
     enabled: true
   - delay:
       hours: 0
@@ -317,7 +317,7 @@
     data: {}
     target:
       entity_id:
-      - button.media_controller_wemod1_soundbar_power_on
+      - button.family_media_controller_soundbar_power_on
     enabled: true
   mode: single
 - id: 3way_kitchen_can_lights

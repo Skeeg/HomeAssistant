@@ -1139,6 +1139,12 @@
               "type": "grid",
               "cards": [
                 {
+                  "type": "heading",
+                  "icon": "mdi:remote",
+                  "heading": "Remote Controls (IR)",
+                  "heading_style": "subtitle"
+                },
+                {
                   "type": "vertical-stack",
                   "cards": [
                     {
@@ -1154,7 +1160,7 @@
                           "icon": "mdi:volume-minus",
                           "name": "TV Volume Down",
                           "icon_height": "50px",
-                          "entity": "button.media_controller_wemod1_main_tv_volume_down"
+                          "entity": "button.family_media_controller_main_tv_volume_down"
                         },
                         {
                           "show_name": true,
@@ -1166,7 +1172,7 @@
                           "icon": "mdi:volume-plus",
                           "icon_height": "50px",
                           "name": "TV Volume Up",
-                          "entity": "button.media_controller_wemod1_main_tv_volume_up"
+                          "entity": "button.family_media_controller_main_tv_volume_up"
                         }
                       ]
                     }
@@ -1188,7 +1194,7 @@
                           "icon": "mdi:volume-minus",
                           "name": "Soundbar Vol Down",
                           "icon_height": "50px",
-                          "entity": "button.media_controller_wemod1_soundbar_volume_down"
+                          "entity": "button.family_media_controller_soundbar_volume_down"
                         },
                         {
                           "show_name": true,
@@ -1200,7 +1206,7 @@
                           "icon": "mdi:volume-plus",
                           "icon_height": "50px",
                           "name": "Soundbar Vol Up",
-                          "entity": "button.media_controller_wemod1_soundbar_volume_up"
+                          "entity": "button.family_media_controller_soundbar_volume_up"
                         }
                       ]
                     }
@@ -1219,12 +1225,6 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "heading",
-                  "icon": "mdi:remote",
-                  "heading": "Remote Controls (IR)",
-                  "heading_style": "subtitle"
-                },
-                {
                   "type": "vertical-stack",
                   "cards": [
                     {
@@ -1240,7 +1240,7 @@
                           "name": "TV Power Off",
                           "icon": "mdi:power-off",
                           "icon_height": "50px",
-                          "entity": "button.media_controller_wemod1_main_tv_power_off"
+                          "entity": "button.family_media_controller_main_tv_power_off"
                         },
                         {
                           "show_name": true,
@@ -1252,7 +1252,7 @@
                           "name": "TV Power On",
                           "icon": "mdi:power",
                           "icon_height": "50px",
-                          "entity": "button.media_controller_wemod1_main_tv_power_on"
+                          "entity": "button.family_media_controller_main_tv_power_on"
                         }
                       ]
                     }
@@ -1274,7 +1274,7 @@
                           "icon_height": "50px",
                           "name": "Soundbar Power Off",
                           "icon": "mdi:power-off",
-                          "entity": "button.media_controller_wemod1_soundbar_power_on"
+                          "entity": "button.family_media_controller_soundbar_power_off"
                         },
                         {
                           "show_name": true,
@@ -1286,7 +1286,7 @@
                           "icon_height": "50px",
                           "name": "Soundbar Power On",
                           "icon": "mdi:power",
-                          "entity": "button.media_controller_wemod1_soundbar_power_on"
+                          "entity": "button.family_media_controller_soundbar_power_on"
                         }
                       ]
                     }
@@ -1322,7 +1322,7 @@
                       "icon": "mdi:video-input-hdmi",
                       "icon_height": "50px",
                       "name": "TV Input-Soundbar",
-                      "entity": "button.media_controller_wemod1_main_tv_selectsoundbarinput"
+                      "entity": "button.family_media_controller_main_tv_selectsoundbarinput"
                     },
                     {
                       "show_name": true,
@@ -1334,7 +1334,7 @@
                       "icon": "mdi:apple",
                       "icon_height": "50px",
                       "name": "Soundbar AppleTV",
-                      "entity": "button.media_controller_wemod1_soundbar_apple_tv"
+                      "entity": "button.family_media_controller_soundbar_apple_tv"
                     },
                     {
                       "show_name": true,
@@ -1346,7 +1346,7 @@
                       "icon": "mdi:steam",
                       "icon_height": "50px",
                       "name": "Soundbar Steam Deck",
-                      "entity": "button.media_controller_wemod1_soundbar_steam"
+                      "entity": "button.family_media_controller_soundbar_steam"
                     },
                     {
                       "show_name": true,
@@ -1358,7 +1358,7 @@
                       "icon": "mdi:nintendo-switch",
                       "icon_height": "50px",
                       "name": "Soundbar Nintendo",
-                      "entity": "button.media_controller_wemod1_soundbar_nintendo"
+                      "entity": "button.family_media_controller_soundbar_nintendo"
                     }
                   ]
                 }
@@ -1647,7 +1647,7 @@
                           "name": "Menu",
                           "icon": "mdi:menu",
                           "icon_height": "50px",
-                          "entity": "button.media_controller_wemod1_main_tv_menu"
+                          "entity": "button.family_media_controller_main_tv_menu"
                         },
                         {
                           "show_name": true,
@@ -1658,7 +1658,7 @@
                           },
                           "name": "Up",
                           "icon": "mdi:arrow-up-bold",
-                          "entity": "button.media_controller_wemod1_main_tv_arrow_up",
+                          "entity": "button.family_media_controller_main_tv_arrow_up",
                           "icon_height": "50px"
                         },
                         {
@@ -1670,7 +1670,7 @@
                           },
                           "name": "Enter",
                           "icon": "mdi:gesture-tap-button",
-                          "entity": "button.media_controller_wemod1_main_tv_enter",
+                          "entity": "button.family_media_controller_main_tv_enter",
                           "icon_height": "50px"
                         }
                       ]
@@ -1692,7 +1692,7 @@
                           },
                           "name": "Left",
                           "icon": "mdi:arrow-left-bold",
-                          "entity": "button.media_controller_wemod1_main_tv_arrow_left",
+                          "entity": "button.family_media_controller_main_tv_arrow_left",
                           "icon_height": "50px"
                         },
                         {
@@ -1704,7 +1704,7 @@
                           },
                           "name": "Down",
                           "icon": "mdi:arrow-down-bold",
-                          "entity": "button.media_controller_wemod1_main_tv_arrow_down",
+                          "entity": "button.family_media_controller_main_tv_arrow_down",
                           "icon_height": "50px"
                         },
                         {
@@ -1716,7 +1716,7 @@
                           },
                           "name": "Right",
                           "icon": "mdi:arrow-right-bold",
-                          "entity": "button.media_controller_wemod1_main_tv_arrow_right",
+                          "entity": "button.family_media_controller_main_tv_arrow_right",
                           "icon_height": "50px"
                         }
                       ]
@@ -1738,7 +1738,7 @@
                           },
                           "name": "Exit",
                           "icon": "mdi:keyboard-esc",
-                          "entity": "button.media_controller_wemod1_main_tv_exit",
+                          "entity": "button.family_media_controller_main_tv_exit",
                           "icon_height": "50px"
                         },
                         {
@@ -1750,7 +1750,7 @@
                           },
                           "name": "Mute",
                           "icon": "mdi:volume-mute",
-                          "entity": "button.media_controller_wemod1_main_tv_mute",
+                          "entity": "button.family_media_controller_main_tv_mute",
                           "icon_height": "50px"
                         }
                       ]

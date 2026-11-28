@@ -4,6 +4,7 @@ substitutions:
   friendly_name: Media Controller WemoD1
   ip_address: 10.3.2.155
   esp8266_board: d1_mini
+  soundbar_transmitter: ir_transmitter
 
 packages:
   api: !include common/api.yaml

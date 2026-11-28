@@ -1,0 +1,45 @@
+---
+# Family (great room) IR blaster (Lolin S2 mini on IR carrier rev B), permanent install.
+# Socket B (underside) GPIO18 = Main TV, id ir_transmitter (also used by the raw send actions).
+# Socket A (top) GPIO16 = Sony soundbar, id ir_soundbar.
+# Replaces the breadboard D1 mini media-controller-wemod1 (10.3.2.155).
+substitutions:
+  esp32_variant: esp32s2
+  name: family-media-controller
+  friendly_name: Family Media Controller
+  ip_address: 10.3.2.189
+  mdi_icon: 'mdi:remote'
+  soundbar_transmitter: ir_soundbar
+  # Pin ESP32 platform WiFi defaults (common/wifi.yaml defaults to ESP8266 values)
+  wifi_output_power: "20.5"
+  wifi_power_save_mode: "LIGHT"
+
+packages:
+  api: !include common/api.yaml
+  common-elements: !include common/common-elements.yaml
+  common-esp32: !include common/common-esp32.yaml
+  esphome: !include common/esphome.yaml
+  logger: !include common/logger.yaml
+  ota: !include common/ota.yaml
+  time: !include common/time.yaml
+  web: !include common/web-server.yaml
+  wifi: !include common/wifi.yaml
+  maintv: !include common/infrared/ir-main-tv.yaml
+  soundbar: !include common/infrared/ir-sony-soundbar.yaml
+  ir-send: !include common/infrared/ir-send-actions.yaml
+
+esphome:
+  area: 'Family'
+
+esp32:
+  variant: ${esp32_variant}
+  framework:
+    type: esp-idf
+
+remote_transmitter:
+  - pin: GPIO16
+    carrier_duty_percent: 50%
+    id: ir_transmitter
+  - pin: GPIO18
+    carrier_duty_percent: 50%
+    id: ir_soundbar

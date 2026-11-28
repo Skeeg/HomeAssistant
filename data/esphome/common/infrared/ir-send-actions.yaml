@@ -1,6 +1,7 @@
 ---
 # Raw IR send actions, so codes can be tried from HA without a reflash.
-# HA exposes them as esphome.<device>_send_<protocol>. Needs one remote_transmitter.
+# HA exposes them as esphome.<device>_send_<protocol>. Sends on id ir_transmitter
+# (on two-transmitter devices, that is the one the device config names so).
 api:
   actions:
     # 16-bit address/command exactly as the receiver logs them (e.g. 0xFB04 / 0xFD02)
@@ -11,6 +12,7 @@ api:
         repeats: int
       then:
         - remote_transmitter.transmit_nec:
+            transmitter_id: ir_transmitter
             address: !lambda 'return (uint16_t) address;'
             command: !lambda 'return (uint16_t) command;'
             command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
@@ -23,6 +25,7 @@ api:
         repeats: int
       then:
         - remote_transmitter.transmit_nec:
+            transmitter_id: ir_transmitter
             address: !lambda 'return (uint16_t) ((((~address) & 0xFF) << 8) | (address & 0xFF));'
             command: !lambda 'return (uint16_t) ((((~command) & 0xFF) << 8) | (command & 0xFF));'
             command_repeats: !lambda 'return (uint16_t) (repeats < 1 ? 1 : repeats);'
@@ -34,6 +37,7 @@ api:
         command: int
       then:
         - remote_transmitter.transmit_samsung:
+            transmitter_id: ir_transmitter
             data: !lambda |-
               auto rev = [](uint8_t b) -> uint32_t {
                 b = (b & 0xF0) >> 4 | (b & 0x0F) << 4;
@@ -49,6 +53,7 @@ api:
         data: string
       then:
         - remote_transmitter.transmit_pronto:
+            transmitter_id: ir_transmitter
             data: !lambda 'return data;'
     - action: send_raw
       variables:
@@ -56,5 +61,6 @@ api:
         carrier_hz: int
       then:
         - remote_transmitter.transmit_raw:
+            transmitter_id: ir_transmitter
             code: !lambda 'return std::vector<int32_t>(code.begin(), code.end());'
             carrier_frequency: !lambda 'return (uint32_t) carrier_hz;'
