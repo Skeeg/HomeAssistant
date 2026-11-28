@@ -645,6 +645,10 @@
                 {
                   "type": "tile",
                   "entity": "switch.master_tv"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.mister_pi"
                 }
               ]
             },
@@ -754,10 +758,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.mister_pi"
                 }
               ]
             },
@@ -1001,6 +1001,168 @@
                         },
                         "target": {}
                       }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "subtitle",
+                  "icon": "mdi:fan",
+                  "heading": "Master Fan (IR)",
+                  "badges": [
+                    {
+                      "type": "entity",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "name": "Advanced",
+                      "show_state": false,
+                      "show_icon": true,
+                      "icon": "mdi:tune-variant",
+                      "color": "primary",
+                      "tap_action": {
+                        "action": "toggle"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:power",
+                      "icon_height": "50px",
+                      "name": "Fan Power",
+                      "entity": "button.master_fan_controller_master_fan_power"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:fan-chevron-down",
+                      "icon_height": "50px",
+                      "name": "Speed Down",
+                      "entity": "button.master_fan_controller_master_fan_speed_down"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:fan-chevron-up",
+                      "icon_height": "50px",
+                      "name": "Speed Up",
+                      "entity": "button.master_fan_controller_master_fan_speed_up"
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:waves",
+                      "icon_height": "50px",
+                      "name": "Mode",
+                      "entity": "button.master_fan_controller_master_fan_mode"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:arrow-left-right",
+                      "icon_height": "50px",
+                      "name": "Horizontal",
+                      "entity": "button.master_fan_controller_master_fan_horizontal_rotation"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:arrow-up-down",
+                      "icon_height": "50px",
+                      "name": "Vertical",
+                      "entity": "button.master_fan_controller_master_fan_vertical_rotation"
+                    }
+                  ],
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "state": "on"
+                    }
+                  ]
+                },
+                {
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 1",
+                      "entity": "button.master_fan_controller_master_fan_timer_1"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 2",
+                      "entity": "button.master_fan_controller_master_fan_timer_2"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 4",
+                      "entity": "button.master_fan_controller_master_fan_timer_4"
+                    }
+                  ],
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "state": "on"
                     }
                   ]
                 }
