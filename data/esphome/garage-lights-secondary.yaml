@@ -1,21 +1,19 @@
 ---
-# Garage 3-way SECONDARY — UDP peer-link PILOT (2026-09-27).
+# Garage 3-way SECONDARY — HA-independent UDP peer link.
 # Presses go straight to garage-lights (primary) over UDP; status LED mirrors
-# the primary's relay (devices/3way-gosund-udp-secondary.yaml). Works with HA down.
-# PILOT: DEBUG logging (UART off) to count flash "Saving" events — revert
-# global_logging_level/logger_baud_rate once the measurement is done.
+# the primary's relay (devices/3way-maxcio-udp-secondary.yaml). Works with HA down.
+# Hardware: Maxcio ("bad button" spare, ex-unused-109), replaced the Gosund
+# (now spares/.unused-136.yaml) whose button stuck and fired repeatedly.
 substitutions:
   name: garage-lights-secondary
   friendly_name: Control Garage Lights Secondary
-  ip_address: 10.3.2.136
+  ip_address: 10.3.2.109
   udp_peer_ip: 10.3.2.135
   udp_peer_name: garage-lights
   mdi_icon: 'mdi:spotlight'
-  global_logging_level: DEBUG
-  logger_baud_rate: "0"
 
 packages:
-  switch: !include devices/3way-gosund-udp-secondary.yaml
+  switch: !include devices/3way-maxcio-udp-secondary.yaml
 
 esphome:
   area: 'Garage'

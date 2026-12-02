@@ -1,0 +1,15 @@
+# Gosund KS-602S. Formerly garage-lights-secondary; pulled 2026-10
+# because its button stuck and fired repeatedly. Bench diagnostics
+# pending: repair or retire. Still runs garage-lights-secondary
+# firmware until reflashed. Move to the esphome root and rename
+# when deploying.
+substitutions:
+  name: unused-136
+  friendly_name: Unused 136
+  ip_address: 10.3.2.136
+
+packages:
+  switch: !include devices/gosund-ks-602s-light-switch.yaml
+
+# esphome:
+#   area: ''
