@@ -1,0 +1,70 @@
+---
+# Master room fan (Woozoo, 9-button IR remote). Extended NEC, address 0xDE80;
+# commands as the receiver logs them (command byte + inverse). No toggle bits:
+# repeated presses send the same frame. Range is short from a D1 mini blaster,
+# so aim and distance matter more than with the TV.
+button:
+  - platform: template
+    name: "Master Fan: Power"
+    icon: 'mdi:power'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xFF00  # cmd 0x00
+  - platform: template
+    name: "Master Fan: Speed Up"
+    icon: 'mdi:fan-chevron-up'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xF708  # cmd 0x08
+  - platform: template
+    name: "Master Fan: Speed Down"
+    icon: 'mdi:fan-chevron-down'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xEF10  # cmd 0x10
+  - platform: template
+    name: "Master Fan: Timer 1"
+    icon: 'mdi:timer-outline'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xED12  # cmd 0x12
+  - platform: template
+    name: "Master Fan: Timer 2"
+    icon: 'mdi:timer-outline'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xF10E  # cmd 0x0E
+  - platform: template
+    name: "Master Fan: Timer 4"
+    icon: 'mdi:timer-outline'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xF50A  # cmd 0x0A
+  # remote key with three wavy lines
+  - platform: template
+    name: "Master Fan: Mode"
+    icon: 'mdi:waves'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xF609  # cmd 0x09
+  - platform: template
+    name: "Master Fan: Horizontal Rotation"
+    icon: 'mdi:arrow-left-right'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xEA15  # cmd 0x15
+  - platform: template
+    name: "Master Fan: Vertical Rotation"
+    icon: 'mdi:arrow-up-down'
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0xDE80
+          command: 0xE916  # cmd 0x16
