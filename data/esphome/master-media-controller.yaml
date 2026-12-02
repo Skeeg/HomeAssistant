@@ -1,17 +1,21 @@
 ---
-# Master room IR blaster (Wemos D1 mini, transmitter on D6). Takes over the
-# master TV buttons from the infrared-controller-scanner bench.
+# Master room IR blaster (Lolin S2 mini on IR carrier rev B), permanent install.
+# Two-LED IR module in socket A (top) on GPIO16, module VCC on VBUS 5 V.
+# Replaces the D1 mini that first held this name (now spares/.unused-ir-blaster).
 substitutions:
+  esp32_variant: esp32s2
   name: master-media-controller
   friendly_name: Master Media Controller
-  ip_address: 10.3.2.178
-  esp8266_board: d1_mini
+  ip_address: 10.3.2.185
   mdi_icon: 'mdi:remote'
+  # Pin ESP32 platform WiFi defaults (common/wifi.yaml defaults to ESP8266 values)
+  wifi_output_power: "20.5"
+  wifi_power_save_mode: "LIGHT"
 
 packages:
   api: !include common/api.yaml
   common-elements: !include common/common-elements.yaml
-  common-esp8266: !include common/common-esp8266.yaml
+  common-esp32: !include common/common-esp32.yaml
   esphome: !include common/esphome.yaml
   logger: !include common/logger.yaml
   ota: !include common/ota.yaml
@@ -24,7 +28,12 @@ packages:
 esphome:
   area: 'Master'
 
+esp32:
+  variant: ${esp32_variant}
+  framework:
+    type: esp-idf
+
 remote_transmitter:
-  pin: D6
+  pin: GPIO16
   carrier_duty_percent: 50%
   id: ir_transmitter
