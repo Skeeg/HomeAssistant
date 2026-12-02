@@ -1,0 +1,12 @@
+# Sonoff POWR320D (POW Elite 20A). Fixed monitor for the dedicated garage
+# circuit on breaker position 10T (t = top, b = bottom of a dual slot).
+substitutions:
+  name: garage-circuit-10t
+  friendly_name: Garage Circuit 10T
+  ip_address: 10.3.2.181
+
+packages:
+  power-monitor: !include devices/sonoff-powr320d-power-monitor.yaml
+
+esphome:
+  area: 'Garage'
