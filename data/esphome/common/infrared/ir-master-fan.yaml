@@ -1,8 +1,8 @@
 ---
 # Master room fan (Woozoo, 9-button IR remote). Extended NEC, address 0xDE80;
 # commands as the receiver logs them (command byte + inverse). No toggle bits:
-# repeated presses send the same frame. Range is short from a D1 mini blaster,
-# so aim and distance matter more than with the TV.
+# repeated presses send the same frame. Range is short, so the fan has its own
+# blaster (master-fan-controller, S2 mini) about 1 m away; verified working.
 button:
   - platform: template
     name: "Master Fan: Power"
