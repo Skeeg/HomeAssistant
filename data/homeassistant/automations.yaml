@@ -255,70 +255,53 @@
       entity_id: media_player.great_room
   mode: single
 - id: GreatRoom_TV_Turn_on_For_Activity
-  alias: GreatRoom_Turn_On_TV
-  description: ''
+  alias: Family Room TV - turn on when Apple TV wakes
+  description: >-
+    The apple_tv integration does not see this Apple TV sleep or wake (2026-12-20),
+    so the TV's standby draw is the main wake signal: about 9 W with the Apple TV
+    asleep, about 21 W once it wakes and sends HDMI, 100+ W with the TV on. The
+    S31 reports a 60 s average, so expect up to about a minute of delay. IR power
+    on is discrete, so repeats are harmless. Power-off is deliberately not automated.
   triggers:
+  - trigger: numeric_state
+    entity_id: sensor.main_tv_power
+    above: 15
+    id: tv_standby_step
   - trigger: state
-    entity_id:
-    - media_player.great_room
-    to: 'on'
-  - trigger: state
-    entity_id:
-    - media_player.great_room
-    to: paused
-  - trigger: state
-    entity_id:
-    - media_player.great_room
-    to: buffering
-  - trigger: state
-    entity_id:
-    - media_player.great_room
-    to: playing
-  conditions: []
+    entity_id: media_player.great_room
+    from:
+    - 'off'
+    - standby
+    to:
+    - idle
+    - paused
+    - playing
+    - buffering
+    - 'on'
+    id: appletv_wake
+  conditions:
+  - condition: numeric_state
+    entity_id: sensor.main_tv_power
+    below: 35
   actions:
   - action: button.press
-    metadata: {}
-    data: {}
     target:
-      entity_id:
-      - button.family_media_controller_main_tv_power_on
-    enabled: true
+      entity_id: button.family_media_controller_main_tv_power_on
   - delay:
-      hours: 0
-      minutes: 0
-      seconds: 0
       milliseconds: 500
   - action: button.press
-    metadata: {}
-    data: {}
     target:
-      entity_id:
-      - button.family_media_controller_soundbar_power_on
-    enabled: true
+      entity_id: button.family_media_controller_main_tv_power_on
   - delay:
-      hours: 0
-      minutes: 0
-      seconds: 0
       milliseconds: 500
   - action: button.press
-    metadata: {}
-    data: {}
     target:
-      entity_id:
-      - button.family_media_controller_main_tv_power_on
-    enabled: true
+      entity_id: button.family_media_controller_soundbar_power_on
   - delay:
-      hours: 0
-      minutes: 0
-      seconds: 0
       milliseconds: 500
   - action: button.press
-    metadata: {}
-    data: {}
     target:
-      entity_id:
-      - button.family_media_controller_soundbar_power_on
-    enabled: true
+      entity_id: button.family_media_controller_main_tv_power_on
   mode: single
 - id: 3way_kitchen_can_lights
   alias: 3-way - Kitchen Can Lights
