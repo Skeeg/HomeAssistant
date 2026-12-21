@@ -1,4 +1,6 @@
 ---
+# OTA uploads are encrypted with the api encryption key (inherited; ESPHome
+# requires one key per device). No password: ESPHome 2027.3.0 drops plaintext OTA.
 ota:
   - platform: esphome
-    password: !secret ota_password
+    encryption: {}
