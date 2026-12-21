@@ -10,3 +10,18 @@ esphome:
 
 packages:
   power-monitor: !include devices/sonoff-s31-power-monitor.yaml
+
+# On-device wake event for the family room automation: the TV standby draw steps
+# from about 9 W to about 21 W when the Apple TV wakes and sends HDMI, and to
+# 100+ W with the TV on. Read the unaveraged reading so HA gets one event within
+# seconds; the 60 s averaged power sensors from the package are unchanged.
+binary_sensor:
+  - platform: template
+    name: "Signal Present"
+    id: tv_signal_present
+    icon: "mdi:video-input-hdmi"
+    lambda: |-
+      return id(my_power).get_raw_state() > 15.0f;
+    filters:
+      - delayed_on: 2s
+      - delayed_off: 10s

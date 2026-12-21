@@ -257,16 +257,19 @@
 - id: GreatRoom_TV_Turn_on_For_Activity
   alias: Family Room TV - turn on when Apple TV wakes
   description: >-
-    The apple_tv integration does not see this Apple TV sleep or wake (2026-12-20),
-    so the TV's standby draw is the main wake signal: about 9 W with the Apple TV
-    asleep, about 21 W once it wakes and sends HDMI, 100+ W with the TV on. The
-    S31 reports a 60 s average, so expect up to about a minute of delay. IR power
-    on is discrete, so repeats are harmless. Power-off is deliberately not automated.
+    The apple_tv integration does not see this Apple TV sleep or wake (2026-12-20).
+    The main-tv S31 detects it on-device instead: binary_sensor
+    main_tv_signal_present turns on when the unaveraged TV draw passes 15 W for 2 s
+    (about 9 W asleep, about 21 W once the Apple TV sends HDMI, 100+ W with the TV
+    on). off -> on only, so a plug reboot (unavailable -> on) does not fire. IR
+    power on is discrete, so repeats are harmless. Power-off is deliberately not
+    automated.
   triggers:
-  - trigger: numeric_state
-    entity_id: sensor.main_tv_power
-    above: 15
-    id: tv_standby_step
+  - trigger: state
+    entity_id: binary_sensor.main_tv_signal_present
+    from: 'off'
+    to: 'on'
+    id: tv_signal_present
   - trigger: state
     entity_id: media_player.great_room
     from:
@@ -279,10 +282,7 @@
     - buffering
     - 'on'
     id: appletv_wake
-  conditions:
-  - condition: numeric_state
-    entity_id: sensor.main_tv_power
-    below: 35
+  conditions: []
   actions:
   - action: button.press
     target:
