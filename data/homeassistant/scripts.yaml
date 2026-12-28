@@ -2,9 +2,9 @@ dad_alarm_script:
   alias: Dad Alarm
   sequence:
   - data: {}
-    service: switch.turn_on
+    service: light.turn_on
     target:
-      entity_id: switch.dads_lamp
+      entity_id: light.dads_lamp
 master_movies_script:
   alias: Master Movies
   sequence:
@@ -81,6 +81,7 @@ bedtime_script:
       - light.study_lights
       - light.third_car_garage_light
       - light.christmas_tree
+      label_id: bedtime
     continue_on_error: true
   - action: switch.turn_off
     metadata: {}

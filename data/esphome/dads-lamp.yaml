@@ -1,12 +1,15 @@
 ---
+# Sonoff BASIC R4 (ex-spare unused-171), replaces the original Basic.
+# device_class keeps the entity id light.dads_lamp.
 substitutions:
   name: dads-lamp
   friendly_name: Dads Lamp
-  ip_address: 10.3.2.111
-  mdi_icon: 'mdi:lamp'
+  ip_address: 10.3.2.171
+  device_class: light
+  mdi_icon: "mdi:lamp"
 
 packages:
-  switch: !include devices/sonoff-basic-r2.yaml
+  switch: !include devices/sonoff-basic-r4.yaml
 
 esphome:
-  area: 'Dads'
+  area: "Dads"
