@@ -1,0 +1,14 @@
+---
+# Sonoff Basic (ex lilys-fan, back in spares 2026-12-28). Still runs the
+# lilys-fan firmware until this config is flashed.
+# Move to the esphome root and rename when deploying.
+substitutions:
+  name: unused-97
+  friendly_name: Unused 97
+  ip_address: 10.3.2.97
+
+packages:
+  switch: !include devices/sonoff-basic-r2.yaml
+
+# esphome:
+#   area: ''

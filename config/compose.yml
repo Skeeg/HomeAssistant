@@ -9,6 +9,7 @@ services:
       TZ: America/Denver
     volumes:
       - ../data/homeassistant:/config
+      - ../data/media:/media
       - /run/dbus:/run/dbus:rw
     privileged: true
     network_mode: host

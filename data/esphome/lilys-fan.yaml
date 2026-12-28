@@ -1,8 +1,10 @@
 ---
+# Sonoff BASIC R4 (ex-spare unused-170), replaces the original Basic at
+# 10.3.2.97. device_class keeps the entity id fan.lilys_fan.
 substitutions:
   name: lilys-fan
   friendly_name: Lilys Fan
-  ip_address: 10.3.2.97
+  ip_address: 10.3.2.170
   device_class: fan
   on_timer_scope: fan
   on_timer_device: fan_1
@@ -11,7 +13,7 @@ substitutions:
   mdi_icon: 'mdi:fan'
 
 packages:
-  switch: !include devices/sonoff-basic-r2.yaml
+  switch: !include devices/sonoff-basic-r4.yaml
   cron-on: !include common/timers/cron-eventing-on-timer.yaml
 
 esphome:
