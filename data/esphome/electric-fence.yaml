@@ -10,10 +10,14 @@ substitutions:
   device_restore_mode: "ALWAYS_ON"
   mdi_icon: mdi:fence-electric
   # Outdoor device on a marginal link (see session log 2026-08-28).
-  # No BLE on this unit, so the radio can stay fully awake.
+  # Radio stays fully awake; this only works because BLE is off (see below).
   wifi_power_save_mode: "NONE"
   wifi_fast_connect: "true"      # skip pre-connect scan on weak signal
   wifi_reboot_timeout: 1h        # avoid reboot-loop on a flaky link
+  # INTENTIONAL, do not enable (Ryan, 2026-12-28): the R4 class turns the BLE
+  # proxy on by default, but BLE needs WiFi modem sleep and airtime that this
+  # weak outdoor link cannot spare. Leave "false" in any fleet-wide BLE change.
+  bluetooth_proxy: "false"
 
 packages:
   switch: !include devices/sonoff-basic-r4.yaml

@@ -5,7 +5,6 @@ substitutions:
   name: unused-177
   friendly_name: Unused 177
   ip_address: 10.3.2.177
-  # bluetooth_proxy: "true"
 
 packages:
   switch: !include devices/sonoff-basic-r4.yaml

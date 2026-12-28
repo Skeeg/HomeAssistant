@@ -8,11 +8,17 @@ substitutions:
   physical_button_pin: GPIO9
   relay_pin: GPIO4
   status_led_pin: GPIO6
+  # Entity type the relay is exposed as: switch (default), light or fan.
+  # The entity id is relay_1 for a switch (what common/timers/* default to),
+  # and light_1 / fan_1 otherwise, same as the Basic R2 class.
+  device_class: switch
+  relay_id: ${"relay_1" if device_class == "switch" else device_class ~ "_1"}
   button_as_internal: "true"
   device_restore_mode: "ALWAYS_OFF"
   mdi_icon: "mdi:power-socket-us"
-  # Set to "true" in the device config to turn this relay into a BLE proxy.
-  bluetooth_proxy: "false"
+  # Every R4 is a BLE proxy by default. Set to "false" in the device config to
+  # opt out, e.g. when the radio must stay awake on a weak WiFi link.
+  bluetooth_proxy: "true"
   # Set to "true" when a wall switch is wired to S1/S2 (vendored ssieb component).
   magic_switch: "false"
   magic_switch_pin: GPIO5
@@ -57,7 +63,7 @@ binary_sensor:
       - delayed_on_off: 50ms
     internal: ${button_as_internal}
     on_press:
-      - switch.toggle: relay_1
+      - ${device_class}.toggle: ${relay_id}
 
 light:
   - platform: status_led
@@ -68,14 +74,19 @@ light:
       number: ${status_led_pin}
       inverted: True
 
-switch:
-  - platform: gpio
-    name: None
-    pin: ${relay_pin}
+${device_class}:
+  - platform: ${"output" if device_class == "switch" else "binary"}
+    id: ${relay_id}
     icon: ${mdi_icon}
-    id: relay_1
+    name: None
+    output: relay_output
     on_turn_off:
       - light.turn_off: blue_led
     on_turn_on:
       - light.turn_on: blue_led
     restore_mode: ${device_restore_mode}
+
+output:
+  - platform: gpio
+    pin: ${relay_pin}
+    id: relay_output

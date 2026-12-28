@@ -12,4 +12,4 @@ external_components:
 magic_switch:
   pin: ${magic_switch_pin}
   on_switch:
-    - switch.toggle: relay_1
+    - ${device_class}.toggle: ${relay_id}
