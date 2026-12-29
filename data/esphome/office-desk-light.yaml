@@ -1,0 +1,15 @@
+---
+# Sonoff BASIC R4 (ex-spare unused-172).
+# device_class makes the entity light.office_desk_light.
+substitutions:
+  name: office-desk-light
+  friendly_name: Office Desk Light
+  ip_address: 10.3.2.172
+  device_class: light
+  mdi_icon: "mdi:desk-lamp"
+
+packages:
+  switch: !include devices/sonoff-basic-r4.yaml
+
+esphome:
+  area: "Office"
