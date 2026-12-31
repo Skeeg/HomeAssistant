@@ -99,3 +99,8 @@ config/*.env
 *.env
 **/.storage/http
 /data/media/
+
+# Local backups. The pre-merge copies hold registry and config entry files
+# outside .storage, so the .storage rules above do not catch them.
+data/homeassistant/*pre-merge-backup*/
+data/homeassistant/*.yaml.bak-*
