@@ -636,466 +636,6 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Room",
-                  "heading_style": "title",
-                  "icon": "mdi:remote-tv"
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Great Room",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Great Room"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Great Room"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Great Room",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Great Room"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Great Room"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Master",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Master"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Master"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Master",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Master"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Master"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Dads",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Dads"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Dads"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Dads",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Dads"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Dads"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Gym",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Gym"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Gym"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Gym",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Gym"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Gym"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Basement",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Basement"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Basement"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Basement",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Basement"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Basement"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Austin",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Austin"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Austin"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Austin",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Austin"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Austin"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Lily",
-                  "icon": "mdi:radiobox-marked",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Lily"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Lily"
-                    }
-                  ]
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "name": "Lily",
-                  "icon": "mdi:radiobox-blank",
-                  "icon_height": "20px",
-                  "hold_action": {
-                    "action": "none"
-                  },
-                  "grid_options": {
-                    "columns": 3,
-                    "rows": "auto"
-                  },
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "input_select.select_option",
-                    "target": {
-                      "entity_id": "input_select.tv_remote_room"
-                    },
-                    "data": {
-                      "option": "Lily"
-                    }
-                  },
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state_not": "Lily"
-                    }
-                  ]
-                }
-              ],
-              "column_span": 4
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
                   "icon": "mdi:television-classic",
                   "heading": "Physical Power",
                   "heading_style": "subtitle"
@@ -1110,28 +650,6 @@
                       "state": "Great Room"
                     }
                   ]
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.master_tv",
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Master"
-                    }
-                  ]
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.mister_pi",
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "input_select.tv_remote_room",
-                      "state": "Master"
-                    }
-                  ]
                 }
               ]
             },
@@ -1144,86 +662,6 @@
                   "heading": "Remote Controls (IR)",
                   "heading_style": "subtitle"
                 },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-minus",
-                          "name": "TV Volume Down",
-                          "icon_height": "50px",
-                          "entity": "button.family_media_controller_main_tv_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "name": "TV Volume Up",
-                          "entity": "button.family_media_controller_main_tv_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-minus",
-                          "name": "Soundbar Vol Down",
-                          "icon_height": "50px",
-                          "entity": "button.family_media_controller_soundbar_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "name": "Soundbar Vol Up",
-                          "entity": "button.family_media_controller_soundbar_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Great Room"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
                 {
                   "type": "vertical-stack",
                   "cards": [
@@ -1292,12 +730,78 @@
                     }
                   ]
                 }
-              ],
-              "visibility": [
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
                 {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Great Room"
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-minus",
+                          "name": "TV Volume Down",
+                          "icon_height": "50px",
+                          "entity": "button.family_media_controller_main_tv_volume_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "name": "TV Volume Up",
+                          "entity": "button.family_media_controller_main_tv_volume_up"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-minus",
+                          "name": "Soundbar Vol Down",
+                          "icon_height": "50px",
+                          "entity": "button.family_media_controller_soundbar_volume_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "name": "Soundbar Vol Up",
+                          "entity": "button.family_media_controller_soundbar_volume_up"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -1361,13 +865,6 @@
                       "entity": "button.family_media_controller_soundbar_nintendo"
                     }
                   ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Great Room"
                 }
               ]
             },
@@ -1614,13 +1111,6 @@
                     }
                   ]
                 }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Great Room"
-                }
               ]
             },
             {
@@ -1757,13 +1247,6 @@
                     }
                   ]
                 }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Great Room"
-                }
               ]
             },
             {
@@ -1772,399 +1255,22 @@
                 {
                   "type": "heading",
                   "heading_style": "subtitle",
-                  "heading": "Master Samsung TV Input (IR)"
-                },
-                {
-                  "show_name": true,
-                  "show_icon": true,
-                  "type": "button",
-                  "tap_action": {
-                    "action": "toggle"
-                  },
-                  "icon": "mdi:power-off",
-                  "icon_height": "50px",
-                  "name": "Master Power Off",
-                  "entity": "button.master_media_controller_master_tv_power_off"
-                },
-                {
-                  "show_name": true,
-                  "show_icon": true,
-                  "type": "button",
-                  "tap_action": {
-                    "action": "toggle"
-                  },
-                  "icon": "mdi:power",
-                  "icon_height": "50px",
-                  "name": "Master Power On",
-                  "entity": "button.master_media_controller_master_tv_power_on"
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
+                  "icon": "mdi:fan",
+                  "heading": "Master Fan (IR)",
+                  "badges": [
                     {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "tap_action": {
-                        "action": "toggle"
-                      },
-                      "icon": "mdi:apple",
-                      "icon_height": "50px",
-                      "name": "Apple TV",
-                      "entity": "button.master_media_controller_master_tv_apple_tv"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "tap_action": {
-                        "action": "toggle"
-                      },
-                      "icon": "mdi:steam",
-                      "icon_height": "50px",
-                      "name": "Steam Deck",
-                      "entity": "button.master_media_controller_master_tv_steam_deck"
-                    },
-                    {
-                      "type": "button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "tap_action": {
-                        "action": "toggle"
-                      },
-                      "icon": "mdi:nintendo-game-boy",
-                      "icon_height": "50px",
-                      "name": "MiSTer",
-                      "entity": "button.master_media_controller_master_tv_mister"
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-minus",
-                          "name": "TV Volume Down",
-                          "icon_height": "50px",
-                          "entity": "button.master_media_controller_master_tv_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "name": "TV Volume Up",
-                          "entity": "button.master_media_controller_master_tv_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Master"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Master Apple TV",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "app_controls"
-                        },
-                        "target": {}
-                      },
-                      "name": "App Control",
-                      "icon": "mdi:microsoft-xbox-controller-view",
-                      "icon_height": "50px",
-                      "entity": "remote.master",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "state_color": false
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "up"
-                        },
-                        "target": {}
-                      },
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "state_color": false
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "control_center"
-                        },
-                        "target": {}
-                      },
-                      "name": "Control Center",
-                      "icon": "mdi:cast-audio-variant",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "state_color": false
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "left"
-                        },
-                        "target": {}
-                      },
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "state_color": false
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "down"
-                        },
-                        "target": {}
-                      },
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "state_color": false
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "right"
-                        },
-                        "target": {}
-                      },
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "state_color": false
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "menu"
-                        },
-                        "target": {}
-                      },
-                      "name": "Menu",
-                      "icon": "mdi:menu",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
+                      "type": "entity",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "name": "Advanced",
                       "show_state": false,
-                      "state_color": false
-                    },
-                    {
-                      "show_name": true,
                       "show_icon": true,
-                      "type": "entity-button",
+                      "icon": "mdi:tune-variant",
+                      "color": "primary",
                       "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "select"
-                        },
-                        "target": {}
-                      },
-                      "name": "Select",
-                      "icon": "mdi:keyboard-return",
-                      "entity": "remote.master",
-                      "icon_height": "50px",
-                      "state_color": false
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "entity": "remote.master",
-                      "name": "Vol Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "volume_down"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "entity": "remote.master",
-                      "name": "Vol Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.master",
-                          "command": "volume_up"
-                        },
-                        "target": {}
+                        "action": "toggle"
                       }
                     }
                   ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Master"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading_style": "subtitle",
-                  "heading": "Dads LG TV Input (IR)"
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "tap_action": {
-                    "action": "toggle"
-                  },
-                  "icon": "mdi:power-off",
-                  "icon_height": "50px",
-                  "name": "Dads Power Off",
-                  "entity": "button.dads_media_controller_dads_tv_power_off"
-                },
-                {
-                  "type": "button",
-                  "show_name": true,
-                  "show_icon": true,
-                  "tap_action": {
-                    "action": "toggle"
-                  },
-                  "icon": "mdi:power",
-                  "icon_height": "50px",
-                  "name": "Dads Power On",
-                  "entity": "button.dads_media_controller_dads_tv_power_on"
                 },
                 {
                   "type": "horizontal-stack",
@@ -2176,10 +1282,10 @@
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:apple",
+                      "icon": "mdi:power",
                       "icon_height": "50px",
-                      "name": "Apple TV",
-                      "entity": "button.dads_media_controller_dads_tv_apple_tv"
+                      "name": "Fan Power",
+                      "entity": "button.master_fan_controller_master_fan_power"
                     },
                     {
                       "type": "button",
@@ -2188,10 +1294,10 @@
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:steam",
+                      "icon": "mdi:fan-chevron-down",
                       "icon_height": "50px",
-                      "name": "Steam Deck",
-                      "entity": "button.dads_media_controller_dads_tv_steam_deck"
+                      "name": "Speed Down",
+                      "entity": "button.master_fan_controller_master_fan_speed_down"
                     },
                     {
                       "type": "button",
@@ -2200,10 +1306,10 @@
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:video-input-hdmi",
+                      "icon": "mdi:fan-chevron-up",
                       "icon_height": "50px",
-                      "name": "HDMI 3",
-                      "entity": "button.dads_media_controller_dads_tv_input_hdmi_3"
+                      "name": "Speed Up",
+                      "entity": "button.master_fan_controller_master_fan_speed_up"
                     }
                   ]
                 },
@@ -2211,49 +1317,97 @@
                   "type": "horizontal-stack",
                   "cards": [
                     {
-                      "type": "entity-button",
+                      "type": "button",
                       "show_name": true,
                       "show_icon": true,
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:volume-minus",
+                      "icon": "mdi:waves",
                       "icon_height": "50px",
-                      "name": "TV Volume Down",
-                      "entity": "button.dads_media_controller_dads_tv_volume_down"
+                      "name": "Mode",
+                      "entity": "button.master_fan_controller_master_fan_mode"
                     },
                     {
-                      "type": "entity-button",
+                      "type": "button",
                       "show_name": true,
                       "show_icon": true,
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:volume-mute",
+                      "icon": "mdi:arrow-left-right",
                       "icon_height": "50px",
-                      "name": "Mute",
-                      "entity": "button.dads_media_controller_dads_tv_mute"
+                      "name": "Horizontal",
+                      "entity": "button.master_fan_controller_master_fan_horizontal_rotation"
                     },
                     {
-                      "type": "entity-button",
+                      "type": "button",
                       "show_name": true,
                       "show_icon": true,
                       "tap_action": {
                         "action": "toggle"
                       },
-                      "icon": "mdi:volume-plus",
+                      "icon": "mdi:arrow-up-down",
                       "icon_height": "50px",
-                      "name": "TV Volume Up",
-                      "entity": "button.dads_media_controller_dads_tv_volume_up"
+                      "name": "Vertical",
+                      "entity": "button.master_fan_controller_master_fan_vertical_rotation"
+                    }
+                  ],
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "state": "on"
                     }
                   ]
-                }
-              ],
-              "visibility": [
+                },
                 {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Dads"
+                  "type": "horizontal-stack",
+                  "cards": [
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 1",
+                      "entity": "button.master_fan_controller_master_fan_timer_1"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 2",
+                      "entity": "button.master_fan_controller_master_fan_timer_2"
+                    },
+                    {
+                      "type": "button",
+                      "show_name": true,
+                      "show_icon": true,
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:timer-outline",
+                      "icon_height": "50px",
+                      "name": "Timer 4",
+                      "entity": "button.master_fan_controller_master_fan_timer_4"
+                    }
+                  ],
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_boolean.master_fan_advanced",
+                      "state": "on"
+                    }
+                  ]
                 }
               ]
             },
@@ -2262,1818 +1416,33 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Dads Apple TV",
+                  "icon": "",
+                  "heading": "RF Lamp Control",
                   "heading_style": "subtitle"
                 },
                 {
-                  "type": "horizontal-stack",
-                  "cards": [
+                  "type": "tile",
+                  "entity": "switch.rf_controller_rf_plug_01",
+                  "name": "Lesley Lamp",
+                  "vertical": false,
+                  "features": [
                     {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "App Control",
-                      "icon": "mdi:microsoft-xbox-controller-view",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "app_controls"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "up"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.dads",
-                      "color": "none"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Control Center",
-                      "icon": "mdi:cast-audio-variant",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "control_center"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.dads",
-                      "color": "none"
+                      "type": "toggle"
                     }
-                  ]
+                  ],
+                  "features_position": "inline"
                 },
                 {
-                  "type": "horizontal-stack",
-                  "cards": [
+                  "type": "tile",
+                  "entity": "switch.rf_controller_rf_plug_02",
+                  "name": "Skeeg Lamp",
+                  "vertical": false,
+                  "features": [
                     {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "left"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "down"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "right"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
+                      "type": "toggle"
                     }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Menu",
-                      "icon": "mdi:menu",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "menu"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Select",
-                      "icon": "mdi:keyboard-return",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "select"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Vol Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "volume_down"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    },
-                    {
-                      "show_name": true,
-                      "show_icon": true,
-                      "type": "entity-button",
-                      "name": "Vol Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.dads",
-                          "command": "volume_up"
-                        },
-                        "target": {}
-                      },
-                      "color": "none",
-                      "entity": "remote.dads"
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Dads"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "icon": "mdi:remote",
-                  "heading": "Remote Controls (IR)",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Power Toggle",
-                          "icon": "mdi:power-cycle",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_power_toggle"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Input",
-                          "icon": "mdi:import",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_input"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Apple TV",
-                          "icon": "mdi:apple",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_apple_tv"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "HDMI 2",
-                          "icon": "mdi:video-input-hdmi",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_input_hdmi_2"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "HDMI 3",
-                          "icon": "mdi:video-input-hdmi",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_input_hdmi_3"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Volume Down",
-                          "icon": "mdi:volume-minus",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Volume Up",
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Channel Down",
-                          "icon": "mdi:menu-down",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_channel_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Channel Up",
-                          "icon": "mdi:menu-up",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_channel_up"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Picture Mode",
-                          "icon": "mdi:image-edit",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_picture_mode"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Sound Mode",
-                          "icon": "mdi:surround-sound",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_sound_mode"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Sleep",
-                          "icon": "mdi:timer-outline",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_sleep_timer"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Gym"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Gym Apple TV",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "App Control",
-                      "icon": "mdi:microsoft-xbox-controller-view",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "app_controls"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "up"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Control Center",
-                      "icon": "mdi:cast-audio-variant",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "control_center"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "left"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "down"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "right"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Menu",
-                      "icon": "mdi:menu",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "menu"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Select",
-                      "icon": "mdi:keyboard-return",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "select"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "volume_down"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.gym",
-                          "command": "volume_up"
-                        },
-                        "target": {}
-                      },
-                      "entity": "remote.gym"
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Gym"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Gym Sharp TV (IR)",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Menu",
-                          "icon": "mdi:menu",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_menu"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Up",
-                          "icon": "mdi:arrow-up-bold",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_up"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "OK",
-                          "icon": "mdi:gesture-tap-button",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_ok"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Left",
-                          "icon": "mdi:arrow-left-bold",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_left"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Down",
-                          "icon": "mdi:arrow-down-bold",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Right",
-                          "icon": "mdi:arrow-right-bold",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_right"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Back",
-                          "icon": "mdi:arrow-u-left-top",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_back"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Exit",
-                          "icon": "mdi:keyboard-esc",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_exit"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Mute",
-                          "icon": "mdi:volume-mute",
-                          "icon_height": "50px",
-                          "entity": "button.gym_media_controller_gym_tv_mute"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Gym"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "icon": "mdi:remote",
-                  "heading": "Remote Controls (IR)",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Power Off",
-                          "icon": "mdi:power-off",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_power_off"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Power On",
-                          "icon": "mdi:power",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_power_on"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Apple TV",
-                          "icon": "mdi:apple",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_1"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Steam Deck",
-                          "icon": "mdi:steam",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_2"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "HDMI 3",
-                          "icon": "mdi:video-input-hdmi",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_3"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "HDMI 4",
-                          "icon": "mdi:video-input-hdmi",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_hdmi_4"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Component",
-                          "icon": "mdi:video-input-component",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_component"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV",
-                          "icon": "mdi:television-classic",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_input_tv"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Volume Down",
-                          "icon": "mdi:volume-minus",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Mute",
-                          "icon": "mdi:volume-mute",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_mute"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "TV Volume Up",
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Channel Down",
-                          "icon": "mdi:menu-down",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_channel_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Channel Up",
-                          "icon": "mdi:menu-up",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_channel_up"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Basement"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Basement Vizio TV (IR)",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Menu",
-                          "icon": "mdi:menu",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_menu"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Up",
-                          "icon": "mdi:arrow-up-bold",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_up"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "OK",
-                          "icon": "mdi:gesture-tap-button",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_ok"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Left",
-                          "icon": "mdi:arrow-left-bold",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_left"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Down",
-                          "icon": "mdi:arrow-down-bold",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Right",
-                          "icon": "mdi:arrow-right-bold",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_right"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Back",
-                          "icon": "mdi:arrow-u-left-top",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_back"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Exit",
-                          "icon": "mdi:keyboard-esc",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_exit"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Info",
-                          "icon": "mdi:information-outline",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_info"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Picture Mode",
-                          "icon": "mdi:image-edit",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_picture_mode"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Aspect",
-                          "icon": "mdi:aspect-ratio",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_aspect"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "name": "Sleep",
-                          "icon": "mdi:timer-outline",
-                          "icon_height": "50px",
-                          "entity": "button.basement_media_controller_basement_tv_sleep_timer"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Basement"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Austin Apple TV",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "App Control",
-                      "icon": "mdi:microsoft-xbox-controller-view",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "app_controls"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "up"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Control Center",
-                      "icon": "mdi:cast-audio-variant",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "control_center"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "left"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "down"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "right"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Menu",
-                      "icon": "mdi:menu",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "menu"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Select",
-                      "icon": "mdi:keyboard-return",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "select"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "volume_down"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.austin",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.austin",
-                          "command": "volume_up"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Austin"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Lily Apple TV",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "App Control",
-                      "icon": "mdi:microsoft-xbox-controller-view",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "app_controls"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Up",
-                      "icon": "mdi:arrow-up-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "up"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Control Center",
-                      "icon": "mdi:cast-audio-variant",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "control_center"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Left",
-                      "icon": "mdi:arrow-left-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "left"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Down",
-                      "icon": "mdi:arrow-down-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "down"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Right",
-                      "icon": "mdi:arrow-right-bold",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "right"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Menu",
-                      "icon": "mdi:menu",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "menu"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Select",
-                      "icon": "mdi:keyboard-return",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "select"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "horizontal-stack",
-                  "cards": [
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Down",
-                      "icon": "mdi:volume-minus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "volume_down"
-                        },
-                        "target": {}
-                      }
-                    },
-                    {
-                      "type": "entity-button",
-                      "show_name": true,
-                      "show_icon": true,
-                      "name": "Vol Up",
-                      "icon": "mdi:volume-plus",
-                      "icon_height": "50px",
-                      "state_color": false,
-                      "hold_action": {
-                        "action": "none"
-                      },
-                      "entity": "remote.lily",
-                      "tap_action": {
-                        "action": "perform-action",
-                        "perform_action": "script.appletv_command",
-                        "data": {
-                          "remote": "remote.lily",
-                          "command": "volume_up"
-                        },
-                        "target": {}
-                      }
-                    }
-                  ]
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "state",
-                  "entity": "input_select.tv_remote_room",
-                  "state": "Lily"
+                  ],
+                  "features_position": "inline"
                 }
               ]
             }
@@ -4844,20 +2213,6 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.deep_freeze",
-                  "tap_action": {
-                    "action": "none"
-                  },
-                  "icon_tap_action": {
-                    "action": "none"
-                  },
-                  "state_content": [
-                    "state",
-                    "last_changed"
-                  ]
-                },
-                {
-                  "type": "tile",
                   "entity": "switch.deep_freeze_2",
                   "tap_action": {
                     "action": "none"
@@ -4872,7 +2227,7 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.garage_hisense_fridge",
+                  "entity": "switch.hisense_fridge",
                   "state_content": [
                     "state",
                     "last_changed"
@@ -4888,7 +2243,7 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.garage_hisense_freezer",
+                  "entity": "switch.hisense_freezer",
                   "state_content": [
                     "state",
                     "last_changed"
@@ -4904,23 +2259,7 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.garage_fridge",
-                  "state_content": [
-                    "state",
-                    "last_changed"
-                  ],
-                  "vertical": false,
-                  "tap_action": {
-                    "action": "none"
-                  },
-                  "icon_tap_action": {
-                    "action": "none"
-                  },
-                  "features_position": "bottom"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.garage_danby_freezer",
+                  "entity": "switch.danby_freezer",
                   "state_content": [
                     "state",
                     "last_changed"

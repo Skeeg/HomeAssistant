@@ -6,7 +6,7 @@
     "items": [
       {
         "id": "b0f6e906f4c74d32899077c47e5f36ee",
-        "url": "/bambu_lab/ha-bambulab-cards.js?v=0.6.53",
+        "url": "/bambu_lab/ha-bambulab-cards.js?v=1.0.11",
         "type": "module"
       }
     ]

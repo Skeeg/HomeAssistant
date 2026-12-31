@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "minor_version": 3,
+  "minor_version": 5,
   "key": "energy",
   "data": {
     "energy_sources": [],
     "device_consumption": [
       {
-        "stat_consumption": "sensor.3dprinter_energy"
-      },
-      {
         "stat_consumption": "sensor.austins_gaming_computer_energy"
-      },
-      {
-        "stat_consumption": "sensor.deep_freeze_energy"
       },
       {
         "stat_consumption": "sensor.deep_freeze_2_energy"
@@ -21,25 +15,10 @@
         "stat_consumption": "sensor.dishwasher_energy"
       },
       {
-        "stat_consumption": "sensor.douglas_lights_energy"
-      },
-      {
-        "stat_consumption": "sensor.fountain_energy"
-      },
-      {
         "stat_consumption": "sensor.front_tree_energy"
       },
       {
-        "stat_consumption": "sensor.garage_freezer_energy"
-      },
-      {
-        "stat_consumption": "sensor.garage_fridge_energy"
-      },
-      {
-        "stat_consumption": "sensor.greenhouse_fan_energy"
-      },
-      {
-        "stat_consumption": "sensor.ground_decor_energy"
+        "stat_consumption": "sensor.office_desk_energy"
       },
       {
         "stat_consumption": "sensor.heat_blankets_energy"
@@ -63,10 +42,10 @@
         "stat_consumption": "sensor.monochrome_printer_energy"
       },
       {
-        "stat_consumption": "sensor.office_desk_energy"
+        "stat_consumption": "sensor.pet_lights_energy"
       },
       {
-        "stat_consumption": "sensor.pet_lights_energy"
+        "stat_consumption": "sensor.pet_lights_2_energy"
       },
       {
         "stat_consumption": "sensor.pool_pump_energy"
@@ -82,8 +61,51 @@
       },
       {
         "stat_consumption": "sensor.washing_machine_energy"
+      },
+      {
+        "stat_consumption": "sensor.3d_printer_energy"
+      },
+      {
+        "stat_consumption": "sensor.grow_lights_energy"
+      },
+      {
+        "stat_consumption": "sensor.garage_circuit_8b_energy"
+      },
+      {
+        "stat_consumption": "sensor.danby_freezer_energy",
+        "included_in_stat": "sensor.garage_circuit_8b_energy"
+      },
+      {
+        "stat_consumption": "sensor.hisense_freezer_energy",
+        "included_in_stat": "sensor.garage_circuit_8b_energy"
+      },
+      {
+        "stat_consumption": "sensor.hisense_fridge_energy",
+        "included_in_stat": "sensor.garage_circuit_8b_energy"
+      },
+      {
+        "stat_consumption": "sensor.office_printer_energy"
+      },
+      {
+        "stat_consumption": "sensor.deployable_15a_power_monitor_energy"
+      },
+      {
+        "stat_consumption": "sensor.deployable_20a_power_monitor_energy"
+      },
+      {
+        "stat_consumption": "sensor.front_yard_decor_1_energy"
+      },
+      {
+        "stat_consumption": "sensor.front_yard_decor_2_energy"
+      },
+      {
+        "stat_consumption": "sensor.garage_circuit_9t_energy"
+      },
+      {
+        "stat_consumption": "sensor.garage_circuit_10t_energy"
       }
     ],
-    "device_consumption_water": []
+    "device_consumption_water": [],
+    "device_consumption_gas": []
   }
 }

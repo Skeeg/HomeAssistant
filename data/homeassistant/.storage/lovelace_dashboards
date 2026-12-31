@@ -23,23 +23,6 @@
         "url_path": "3d-printer"
       },
       {
-        "id": "dashboard_default",
-        "show_in_sidebar": false,
-        "title": "Default",
-        "require_admin": true,
-        "mode": "storage",
-        "url_path": "dashboard-default"
-      },
-      {
-        "id": "archive_backup",
-        "show_in_sidebar": false,
-        "icon": "mdi:archive",
-        "title": "Archive Backup",
-        "require_admin": true,
-        "mode": "storage",
-        "url_path": "archive-backup"
-      },
-      {
         "id": "dashboard_home",
         "show_in_sidebar": true,
         "icon": "mdi:home",
@@ -79,7 +62,7 @@
         "id": "cooking_status",
         "show_in_sidebar": true,
         "icon": "mdi:stove",
-        "title": "Cooking Status",
+        "title": "Food Prep",
         "require_admin": false,
         "mode": "storage",
         "url_path": "cooking-status"
@@ -92,6 +75,23 @@
         "require_admin": false,
         "show_in_sidebar": true,
         "mode": "storage"
+      },
+      {
+        "id": "dashboard_labels",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Labels",
+        "url_path": "dashboard-labels",
+        "mode": "storage"
+      },
+      {
+        "id": "tv_remote",
+        "url_path": "tv-remote",
+        "title": "TV Remote",
+        "icon": "mdi:remote-tv",
+        "mode": "storage",
+        "show_in_sidebar": true,
+        "require_admin": false
       }
     ]
   }

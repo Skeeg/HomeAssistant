@@ -50,79 +50,6 @@
                           "tap_action": {
                             "action": "toggle"
                           },
-                          "icon": "mdi:volume-minus",
-                          "name": "TV Volume Down",
-                          "icon_height": "50px",
-                          "entity": "button.family_media_controller_main_tv_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "name": "TV Volume Up",
-                          "entity": "button.family_media_controller_main_tv_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-minus",
-                          "name": "Soundbar Vol Down",
-                          "icon_height": "50px",
-                          "entity": "button.family_media_controller_soundbar_volume_down"
-                        },
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
-                          "icon": "mdi:volume-plus",
-                          "icon_height": "50px",
-                          "name": "Soundbar Vol Up",
-                          "entity": "button.family_media_controller_soundbar_volume_up"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "horizontal-stack",
-                      "cards": [
-                        {
-                          "show_name": true,
-                          "show_icon": true,
-                          "type": "entity-button",
-                          "tap_action": {
-                            "action": "toggle"
-                          },
                           "name": "TV Power Off",
                           "icon": "mdi:power-off",
                           "icon_height": "50px",
@@ -173,6 +100,79 @@
                           "name": "Soundbar Power On",
                           "icon": "mdi:power",
                           "entity": "button.family_media_controller_soundbar_power_on"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-minus",
+                          "name": "TV Volume Down",
+                          "icon_height": "50px",
+                          "entity": "button.family_media_controller_main_tv_volume_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "name": "TV Volume Up",
+                          "entity": "button.family_media_controller_main_tv_volume_up"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-minus",
+                          "name": "Soundbar Vol Down",
+                          "icon_height": "50px",
+                          "entity": "button.family_media_controller_soundbar_volume_down"
+                        },
+                        {
+                          "show_name": true,
+                          "show_icon": true,
+                          "type": "entity-button",
+                          "tap_action": {
+                            "action": "toggle"
+                          },
+                          "icon": "mdi:volume-plus",
+                          "icon_height": "50px",
+                          "name": "Soundbar Vol Up",
+                          "entity": "button.family_media_controller_soundbar_volume_up"
                         }
                       ]
                     }
@@ -1165,6 +1165,41 @@
                       "state": "on"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "icon": "",
+                  "heading": "RF Lamp Control",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.rf_controller_rf_plug_01",
+                  "name": "Lesley Lamp",
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "toggle"
+                    }
+                  ],
+                  "features_position": "inline"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.rf_controller_rf_plug_02",
+                  "name": "Skeeg Lamp",
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "toggle"
+                    }
+                  ],
+                  "features_position": "inline"
                 }
               ]
             }

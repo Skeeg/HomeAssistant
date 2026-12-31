@@ -308,9 +308,6 @@
                   "type": "entities",
                   "entities": [
                     {
-                      "entity": "switch.deep_freeze"
-                    },
-                    {
                       "entity": "switch.deep_freeze_2"
                     },
                     {
@@ -327,12 +324,6 @@
                     },
                     {
                       "entity": "switch.front_tree"
-                    },
-                    {
-                      "entity": "switch.garage_freezer"
-                    },
-                    {
-                      "entity": "switch.garage_fridge"
                     },
                     {
                       "entity": "switch.heat_blankets"
