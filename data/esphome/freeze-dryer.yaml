@@ -1,0 +1,11 @@
+---
+# Sonoff POWR320D (POW Elite 20A) on the freeze dryer. An OTA reboot drops the
+# relay for a moment: flash only between batches, never mid-cycle.
+substitutions:
+  name: freeze-dryer
+  friendly_name: Freeze Dryer
+  ip_address: 10.3.2.169
+  # bluetooth_proxy: "true"
+
+packages:
+  power-monitor: !include devices/sonoff-powr320d-power-monitor.yaml

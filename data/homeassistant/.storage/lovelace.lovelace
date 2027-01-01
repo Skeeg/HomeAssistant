@@ -2613,7 +2613,7 @@
               "cards": [
                 {
                   "type": "tile",
-                  "entity": "switch.deployable_20a_power_monitor",
+                  "entity": "switch.freeze_dryer",
                   "vertical": false,
                   "tap_action": {
                     "action": "none"
@@ -2636,7 +2636,7 @@
                   "type": "history-graph",
                   "entities": [
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_current"
+                      "entity": "sensor.freeze_dryer_current"
                     }
                   ],
                   "show_names": true,
@@ -2652,7 +2652,7 @@
                   "type": "history-graph",
                   "entities": [
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_energy"
+                      "entity": "sensor.freeze_dryer_energy"
                     }
                   ],
                   "show_names": true,
@@ -2668,28 +2668,28 @@
                   "type": "entities",
                   "entities": [
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_power"
+                      "entity": "sensor.freeze_dryer_power"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_apparent_power"
+                      "entity": "sensor.freeze_dryer_apparent_power"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_power_factor"
+                      "entity": "sensor.freeze_dryer_power_factor"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_current"
+                      "entity": "sensor.freeze_dryer_current"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_energy"
+                      "entity": "sensor.freeze_dryer_energy"
                     },
                     {
-                      "entity": "binary_sensor.deployable_20a_power_monitor_load"
+                      "entity": "binary_sensor.freeze_dryer_load"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_voltage"
+                      "entity": "sensor.freeze_dryer_voltage"
                     },
                     {
-                      "entity": "sensor.deployable_20a_power_monitor_total_energy"
+                      "entity": "sensor.freeze_dryer_total_energy"
                     }
                   ]
                 }

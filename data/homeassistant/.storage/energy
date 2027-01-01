@@ -90,7 +90,7 @@
         "stat_consumption": "sensor.deployable_15a_power_monitor_energy"
       },
       {
-        "stat_consumption": "sensor.deployable_20a_power_monitor_energy"
+        "stat_consumption": "sensor.freeze_dryer_energy"
       },
       {
         "stat_consumption": "sensor.front_yard_decor_1_energy"
